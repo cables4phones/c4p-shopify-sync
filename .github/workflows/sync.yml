@@ -1,0 +1,52 @@
+name: MobileSentrix to Shopify sync
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"   # every 4 hours; the daily job starts after 3am UK time and carries on in later runs
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto (normal), full (add new products now), light (stock and prices now), test, status"
+        default: auto
+
+concurrency:
+  group: c4p-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: curl, mbstring, iconv
+      - name: Run sync
+        env:
+          SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MS_CONSUMER_NAME: ${{ secrets.MS_CONSUMER_NAME }}
+          MS_CONSUMER_KEY: ${{ secrets.MS_CONSUMER_KEY }}
+          MS_CONSUMER_SECRET: ${{ secrets.MS_CONSUMER_SECRET }}
+          MS_ACCESS_TOKEN: ${{ secrets.MS_ACCESS_TOKEN }}
+          MS_ACCESS_TOKEN_SECRET: ${{ secrets.MS_ACCESS_TOKEN_SECRET }}
+          C4P_MAX_SECONDS: "19800"
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ] || [ "$MODE" = "auto" ]; then MODE=""; fi
+          php sync.php $MODE
+      - name: Save progress
+        if: always()
+        run: |
+          rm -f data/shopify_token.json data/ms_token.json data/lock data/*.tmp
+          git config user.name "c4p-sync"
+          git config user.email "c4p-sync@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Sync progress $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || (git pull --rebase && git push)

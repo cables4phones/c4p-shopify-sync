@@ -414,27 +414,125 @@ final class C4P_Engine {
 		}
 		$handle = C4P_Rules::slug( $title );
 		$desc   = 'Buy ' . $title . ' at ' . $this->cfg['store_name'] . '. Phone and tablet parts and accessories, UK stock and fast delivery.';
-		$d      = $this->sh->gql(
-			'mutation($input: CollectionInput!) { collectionCreate(input: $input) { collection { id handle } userErrors { field message } } }',
-			array(
-				'input' => array(
-					'title'   => $title,
-					'handle'  => $handle,
-					'ruleSet' => array(
-						'appliedDisjunctively' => false,
-						'rules'                => array( array( 'column' => 'TAG', 'relation' => 'EQUALS', 'condition' => $title ) ),
-					),
-					'seo'     => array( 'title' => $title . ' | ' . $this->cfg['store_name'], 'description' => C4P_Rules::trim_to( $desc, 155 ) ),
-				),
-			)
+		$input  = array(
+			'title'  => $title,
+			'handle' => $handle,
+			'seo'    => array( 'title' => $title . ' | ' . $this->cfg['store_name'], 'description' => C4P_Rules::trim_to( $desc, 155 ) ),
 		);
+		// Same description as the website's category (compatible models etc.), when there is one.
+		$wp = $this->wp_category_descriptions();
+		if ( ! empty( $wp[ $key ] ) ) {
+			$input['descriptionHtml'] = $wp[ $key ];
+			$plain                    = C4P_Rules::plain( $wp[ $key ] );
+			if ( strlen( $plain ) >= 40 ) {
+				$input['seo']['description'] = C4P_Rules::trim_to( $plain, 155 );
+			}
+		}
+		// Shopify allows 5,000 automatic collections; after that, manual collections (100,000 allowed) are used.
+		$smart = (int) ( isset( $this->state['smart_count'] ) ? $this->state['smart_count'] : 0 ) < 4900;
+		if ( $smart ) {
+			$input['ruleSet'] = array(
+				'appliedDisjunctively' => false,
+				'rules'                => array( array( 'column' => 'TAG', 'relation' => 'EQUALS', 'condition' => $title ) ),
+			);
+		}
+		$mut = 'mutation($input: CollectionInput!) { collectionCreate(input: $input) { collection { id handle } userErrors { field message } } }';
+		$d   = $this->sh->gql( $mut, array( 'input' => $input ) );
+		if ( $smart && ! empty( $d['collectionCreate']['userErrors'] ) && false !== stripos( json_encode( $d['collectionCreate']['userErrors'] ), 'limit' ) ) {
+			$this->state['smart_count'] = 99999; // automatic-collection limit reached: manual from now on
+			$smart                      = false;
+			unset( $input['ruleSet'] );
+			$d = $this->sh->gql( $mut, array( 'input' => $input ) );
+		}
 		C4P_Shopify::check( $d['collectionCreate'], 'Create collection ' . $title );
 		$c = $d['collectionCreate']['collection'];
 		$this->publish_online( $c['id'] );
-		$info = array( 'id' => $c['id'], 'handle' => $c['handle'], 'manual' => false );
+		if ( $smart ) {
+			$this->state['smart_count'] = (int) ( isset( $this->state['smart_count'] ) ? $this->state['smart_count'] : 0 ) + 1;
+		}
+		$info = array( 'id' => $c['id'], 'handle' => $c['handle'], 'manual' => ! $smart );
 		$this->state['collections'][ $key ] = $info;
 		$this->log( 'Created collection: ' . $title );
 		return $info;
+	}
+
+	private $wp_desc = null;
+
+	/**
+	 * The website's category descriptions, keyed by collection name (same naming as the import file).
+	 * Downloaded once from the WooCommerce public Store API while cables4phones.com is still online, then kept in data/.
+	 */
+	private function wp_category_descriptions() {
+		if ( null !== $this->wp_desc ) {
+			return $this->wp_desc;
+		}
+		$file = $this->dir . '/wp_categories.json';
+		if ( is_file( $file ) ) {
+			$this->wp_desc = $this->read_json( 'wp_categories.json' );
+			return $this->wp_desc;
+		}
+		$this->wp_desc = array();
+		if ( empty( $this->cfg['wp_categories_url'] ) || ! empty( $this->state['wp_cats_tried'] ) ) {
+			return $this->wp_desc;
+		}
+		$this->state['wp_cats_tried'] = time();
+		$cats                         = array();
+		for ( $page = 1; $page <= 100; $page++ ) {
+			list( $code, $body ) = C4P_Http::request( 'GET', $this->cfg['wp_categories_url'] . '?per_page=100&page=' . $page, array( 'Accept: application/json' ) );
+			$rows                = json_decode( (string) $body, true );
+			if ( $code < 200 || $code >= 300 || ! is_array( $rows ) || ! $rows ) {
+				break;
+			}
+			$new = 0;
+			foreach ( $rows as $r ) {
+				if ( isset( $r['id'] ) && ! isset( $cats[ (int) $r['id'] ] ) ) {
+					$cats[ (int) $r['id'] ] = $r;
+					$new++;
+				}
+			}
+			if ( ! $new || count( $rows ) < 100 ) {
+				break;
+			}
+		}
+		if ( ! $cats ) {
+			$this->log( 'Could not download the website category descriptions (the website may be offline or blocking). Collections use a standard description.' );
+			return $this->wp_desc;
+		}
+		// Collection names: the category name, or "<parent name> <name>" when the same name is used in several places (level 3 and below).
+		$count = array();
+		foreach ( $cats as $c ) {
+			$k           = strtolower( trim( C4P_Rules::decode( $c['name'] ) ) );
+			$count[ $k ] = ( isset( $count[ $k ] ) ? $count[ $k ] : 0 ) + 1;
+		}
+		$titles = array();
+		$title  = function ( $id ) use ( &$title, &$titles, $cats, $count ) {
+			if ( isset( $titles[ $id ] ) ) {
+				return $titles[ $id ];
+			}
+			$c     = $cats[ $id ];
+			$name  = trim( C4P_Rules::decode( $c['name'] ) );
+			$depth = 0;
+			$cur   = $c;
+			while ( ! empty( $cur['parent'] ) && isset( $cats[ (int) $cur['parent'] ] ) && $depth < 15 ) {
+				$depth++;
+				$cur = $cats[ (int) $cur['parent'] ];
+			}
+			$t = $name;
+			if ( $depth >= 2 && $count[ strtolower( $name ) ] > 1 ) {
+				$t = $title( (int) $c['parent'] ) . ' ' . $name;
+			}
+			$titles[ $id ] = str_replace( ',', '', $t );
+			return $titles[ $id ];
+		};
+		foreach ( $cats as $id => $c ) {
+			$d = trim( (string) ( isset( $c['description'] ) ? $c['description'] : '' ) );
+			if ( '' !== $d ) {
+				$this->wp_desc[ strtolower( $title( $id ) ) ] = $d;
+			}
+		}
+		$this->write_json( 'wp_categories.json', $this->wp_desc );
+		$this->log( 'Saved ' . count( $this->wp_desc ) . ' website category descriptions for the collections.' );
+		return $this->wp_desc;
 	}
 
 	/** Makes sure every tag has its collection; adds the product to any manual one. Returns the deepest collection. */

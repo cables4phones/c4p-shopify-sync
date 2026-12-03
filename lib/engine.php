@@ -335,7 +335,7 @@ final class C4P_Engine {
 	}
 
 	/** Collection names (deepest last) for a product's MobileSentrix category ids. */
-	private function ms_category_path( $ms_ids ) {
+	private function ms_category_path( $ms_ids, $legacy = false ) {
 		$tree = $this->tree();
 		if ( ! $tree ) {
 			return array();
@@ -343,6 +343,14 @@ final class C4P_Engine {
 		$roots = array();
 		foreach ( (array) $this->cfg['root_map'] as $k => $v ) {
 			$roots[ (int) $k ] = $v;
+		}
+		if ( ! $legacy ) {
+			// Other MobileSentrix top-level categories (Board Components, Tools & Supplies...) keep their own name.
+			foreach ( $tree as $tid => $n ) {
+				if ( 0 === (int) $n['parent'] && ! isset( $roots[ (int) $tid ] ) && ! preg_match( '/featured|new arrival|sale|clearance|shop by|brands?$/i', $n['name'] ) ) {
+					$roots[ (int) $tid ] = trim( C4P_Rules::decode( $n['name'] ) );
+				}
+			}
 		}
 		$best = array();
 		foreach ( (array) $ms_ids as $id ) {
@@ -364,6 +372,9 @@ final class C4P_Engine {
 			for ( $i = 1; $i < count( $chain ); $i++ ) {
 				$labels[] = $this->cat_label( $chain[ $i ], $tree, $labels[0], $i, $labels[ $i - 1 ] );
 			}
+			if ( ! $legacy ) {
+				$labels = C4P_Rules::regroup_others( $labels, array_map( function ( $cid ) use ( $tree ) { return trim( C4P_Rules::decode( $tree[ $cid ]['name'] ) ); }, $chain ) );
+			}
 			if ( count( $labels ) > count( $best ) ) {
 				$best = $labels;
 			}
@@ -372,8 +383,8 @@ final class C4P_Engine {
 	}
 
 	/** All category tags for a MobileSentrix product (category path, device brand + model, LCD make). */
-	private function category_tags( $rec, $name, $is_device ) {
-		$path = $this->ms_category_path( isset( $rec['category_ids'] ) ? (array) $rec['category_ids'] : array() );
+	private function category_tags( $rec, $name, $is_device, $legacy = false ) {
+		$path = $this->ms_category_path( isset( $rec['category_ids'] ) ? (array) $rec['category_ids'] : array(), $legacy );
 		if ( ! $path ) {
 			$path = $is_device ? C4P_Rules::device_category( $name ) : C4P_Rules::best_categories( $name );
 		}
@@ -390,7 +401,9 @@ final class C4P_Engine {
 			}
 		}
 		$tags = array_merge( $tags, C4P_Rules::lcd_tags( $name ) );
-		$tags = array_merge( $tags, C4P_Rules::model_tags( $name, $tags ) );
+		if ( ! $legacy ) {
+			$tags = array_merge( $tags, C4P_Rules::model_tags( $name, $tags ) );
+		}
 		$tags = array_map(
 			function ( $t ) {
 				return trim( str_replace( ',', '', $t ) ); // Shopify tags cannot hold commas
@@ -716,6 +729,25 @@ final class C4P_Engine {
 				$changed      = true;
 			}
 		}
+		// Category rules change over time: bring existing products' category tags up to date (only tags the sync set).
+		$name_now = trim( preg_replace( '/\s+/u', ' ', C4P_Rules::decode( strip_tags( isset( $rec['name'] ) ? $rec['name'] : $sku ) ) ) );
+		$new_tags = $this->category_tags( $rec, $name_now, $this->is_device( $rec ) );
+		$old_tags = isset( $entry['tags'] ) ? (array) $entry['tags'] : $this->category_tags( $rec, $name_now, $this->is_device( $rec ), true );
+		$add      = array_values( array_diff( $new_tags, $old_tags ) );
+		$remove   = array_values( array_diff( $old_tags, $new_tags ) );
+		if ( $add || $remove ) {
+			if ( $add ) {
+				$d = $this->sh->gql( 'mutation($id: ID!, $t: [String!]!) { tagsAdd(id: $id, tags: $t) { userErrors { field message } } }', array( 'id' => $entry['pid'], 't' => $add ) );
+				C4P_Shopify::check( $d['tagsAdd'], 'Add categories' );
+				$this->attach_collections( $add, $entry['pid'] );
+			}
+			if ( $remove ) {
+				$d = $this->sh->gql( 'mutation($id: ID!, $t: [String!]!) { tagsRemove(id: $id, tags: $t) { userErrors { field message } } }', array( 'id' => $entry['pid'], 't' => $remove ) );
+				C4P_Shopify::check( $d['tagsRemove'], 'Remove old categories' );
+			}
+			$changed = true;
+		}
+		$entry['tags']        = $new_tags;
 		$entry['seen']        = time();
 		$this->map[ $entity ] = $entry;
 		$this->dirty_map      = true;
@@ -818,6 +850,7 @@ final class C4P_Engine {
 			'qty'    => (int) $qty,
 			'status' => $input['status'],
 			'img'    => $has_img ? 1 : 0,
+			'tags'   => $tags,
 			'seen'   => time(),
 		);
 		$this->dirty_map = true;

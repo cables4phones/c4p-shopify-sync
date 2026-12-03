@@ -340,6 +340,70 @@ final class C4P_Rules {
 		return array( self::LCD_PARENT, $label . ' ' . self::LCD_PARENT );
 	}
 
+	/* ---------------- "Others" categories split by brand ---------------- */
+
+	/**
+	 * MobileSentrix puts many models straight under "Others" (e.g. Board Components > Others > Pixel 6).
+	 * Regroup them by brand, and Samsung by series:
+	 *   Board Components > Google Board Components > Google Pixel 6 Board Components
+	 *   Board Components > Samsung Board Components > Samsung A Series Board Components > Samsung Galaxy A12 (A125 / 2020) Board Components
+	 */
+	public static function regroup_others( array $labels, array $raw ) {
+		$root = $labels[0];
+		if ( count( $raw ) < 3 || ! preg_match( '/^others?$/i', $raw[1] ) ) {
+			return $labels;
+		}
+		$model = $raw[ count( $raw ) - 1 ];
+		$l     = strtolower( $model );
+		$brands = array(
+			'/\b(galaxy|samsung)\b/'            => 'Samsung',
+			'/\bpixel\b/'                       => 'Google',
+			'/\b(moto|motorola|droid)\b/'       => 'Motorola',
+			'/\btcl\b/'                         => 'TCL',
+			'/\bsurface\b/'                     => 'Microsoft',
+			'/\bcelero\b/'                      => 'Boost Mobile',
+			'/\b(t-mobile|revvl)\b/'            => 'T-Mobile',
+			'/\blg\b/'                          => 'LG',
+			'/\b(iphone|ipad|macbook|apple)\b/' => 'Apple',
+			'/\bhuawei\b/'                      => 'Huawei',
+			'/\b(xiaomi|redmi|poco)\b/'         => 'Xiaomi',
+			'/\boneplus\b/'                     => 'OnePlus',
+			'/\bnokia\b/'                       => 'Nokia',
+			'/\b(sony|xperia)\b/'               => 'Sony',
+		);
+		$brand = '';
+		foreach ( $brands as $re => $b ) {
+			if ( preg_match( $re, $l ) ) {
+				$brand = $b;
+				break;
+			}
+		}
+		if ( '' === $brand ) {
+			return $labels;
+		}
+		$suffix = ' ' . $root;
+		$full   = 0 === stripos( $model, $brand ) ? $model : $brand . ' ' . $model;
+		$out    = array( $root, $brand . $suffix );
+		if ( 'Samsung' === $brand ) {
+			$m = preg_replace( '/^(samsung\s+)?(galaxy\s+)?/i', '', $model );
+			$series = '';
+			if ( preg_match( '/^tab\b/i', $m ) ) {
+				$series = 'Tab';
+			} elseif ( preg_match( '/^note\b/i', $m ) ) {
+				$series = 'Note';
+			} elseif ( preg_match( '/^z\s*(fold|flip)/i', $m ) ) {
+				$series = 'Z';
+			} elseif ( preg_match( '/^([a-z])\d/i', $m, $mm ) ) {
+				$series = strtoupper( $mm[1] );
+			}
+			if ( '' !== $series ) {
+				$out[] = 'Samsung ' . $series . ' Series' . $suffix;
+			}
+		}
+		$out[] = str_replace( ',', '', $full ) . $suffix;
+		return $out;
+	}
+
 	/* ---------------- model sub-collections ---------------- */
 
 	/** The make for a product name: "Apple", "Samsung", "Google"... (from the LCD make list). */

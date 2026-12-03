@@ -123,6 +123,9 @@ final class C4P_Engine {
 					case 'publish':
 						$this->step_publish();
 						break;
+					case 'collections':
+						$this->step_collections();
+						break;
 					default:
 						$this->finish();
 				}
@@ -167,6 +170,9 @@ final class C4P_Engine {
 		if ( $full || ! is_file( $this->dir . '/cats.json' ) ) {
 			array_unshift( $phases, 'cats' );
 		}
+		if ( $full ) {
+			$phases[] = 'collections'; // weekly: hide empty collections, show ones that have products again
+		}
 		$this->state['last_daily'] = $today;
 		$this->state['job']        = array(
 			'state'   => 'running',
@@ -191,6 +197,10 @@ final class C4P_Engine {
 		$j   = &$this->state['job'];
 		$i   = array_search( $j['phase'], $j['phases'], true );
 		$nxt = ( false !== $i && isset( $j['phases'][ $i + 1 ] ) ) ? $j['phases'][ $i + 1 ] : 'done';
+		if ( 'done' === $nxt && ! empty( $j['full'] ) && ! in_array( 'collections', $j['phases'], true ) ) {
+			$j['phases'][] = 'collections'; // jobs started before this step existed
+			$nxt           = 'collections';
+		}
 		$j['phase']  = $nxt;
 		$j['page']   = 1;
 		$j['pages']  = 0;
@@ -1022,6 +1032,47 @@ final class C4P_Engine {
 			return;
 		}
 		$this->next_phase();
+	}
+
+	/* ================= hide empty collections ================= */
+
+	/** Collections the sync made with no products are taken off the online store; they come back when they get products. */
+	private function step_collections() {
+		$j   = &$this->state['job'];
+		$all = array_values( isset( $this->state['collections'] ) ? $this->state['collections'] : array() );
+		$pos = (int) ( isset( $j['cpos'] ) ? $j['cpos'] : 0 );
+		if ( empty( $this->state['publication_id'] ) || $pos >= count( $all ) ) {
+			if ( isset( $j['hidden'] ) ) {
+				$this->log( 'Collections checked: ' . (int) $j['hidden'] . ' empty ones hidden, ' . (int) $j['shown'] . ' shown again.' );
+			}
+			unset( $j['cpos'], $j['hidden'], $j['shown'] );
+			$this->next_phase();
+			return;
+		}
+		$batch = array_slice( $all, $pos, 100 );
+		$d     = $this->sh->gql(
+			'query($ids: [ID!]!, $pub: ID!) { nodes(ids: $ids) { ... on Collection { id productsCount { count } publishedOnPublication(publicationId: $pub) } } }',
+			array( 'ids' => array_column( $batch, 'id' ), 'pub' => $this->state['publication_id'] )
+		);
+		foreach ( (array) $d['nodes'] as $c ) {
+			if ( empty( $c['id'] ) ) {
+				continue;
+			}
+			$count = (int) $c['productsCount']['count'];
+			if ( 0 === $count && $c['publishedOnPublication'] ) {
+				$u = $this->sh->gql(
+					'mutation($id: ID!, $input: [PublicationInput!]!) { publishableUnpublish(id: $id, input: $input) { userErrors { field message } } }',
+					array( 'id' => $c['id'], 'input' => array( array( 'publicationId' => $this->state['publication_id'] ) ) )
+				);
+				if ( empty( $u['publishableUnpublish']['userErrors'] ) ) {
+					$j['hidden'] = (int) ( isset( $j['hidden'] ) ? $j['hidden'] : 0 ) + 1;
+				}
+			} elseif ( $count > 0 && ! $c['publishedOnPublication'] ) {
+				$this->publish_online( $c['id'] );
+				$j['shown'] = (int) ( isset( $j['shown'] ) ? $j['shown'] : 0 ) + 1;
+			}
+		}
+		$j['cpos'] = $pos + count( $batch );
 	}
 
 	/* ================= status ================= */

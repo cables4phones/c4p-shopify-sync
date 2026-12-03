@@ -350,6 +350,20 @@ final class C4P_Rules {
 	 */
 	public static function regroup_others( array $labels, array $raw ) {
 		$root = $labels[0];
+		// Samsung series sitting straight under the top category (Board Components > Galaxy S Series > Galaxy S9)
+		// go under the Samsung category; Edge models also get a Galaxy Edge category.
+		if ( count( $raw ) >= 2 && preg_match( '/^galaxy\s+(s|note|a|j|tab|z)\s+series$/i', $raw[1], $gm ) && 'Board Components' === $root ) {
+			$out = array( $root, 'Samsung ' . $root, 'Samsung ' . $raw[1] . ' ' . $root );
+			if ( count( $raw ) >= 3 ) {
+				$model = $raw[ count( $raw ) - 1 ];
+				$full  = 0 === stripos( $model, 'samsung' ) ? $model : 'Samsung ' . $model;
+				if ( preg_match( '/\bedge\b/i', $model ) ) {
+					$out[] = 'Samsung Galaxy Edge Series ' . $root;
+				}
+				$out[] = str_replace( ',', '', $full ) . ' ' . $root;
+			}
+			return $out;
+		}
 		if ( count( $raw ) < 3 || ! preg_match( '/^others?$/i', $raw[1] ) ) {
 			return $labels;
 		}
@@ -398,6 +412,9 @@ final class C4P_Rules {
 			}
 			if ( '' !== $series ) {
 				$out[] = 'Samsung ' . $series . ' Series' . $suffix;
+			}
+			if ( preg_match( '/\bedge\b/i', $m ) ) {
+				$out[] = 'Samsung Galaxy Edge Series' . $suffix;
 			}
 		}
 		$out[] = str_replace( ',', '', $full ) . $suffix;

@@ -340,6 +340,64 @@ final class C4P_Rules {
 		return array( self::LCD_PARENT, $label . ' ' . self::LCD_PARENT );
 	}
 
+	/* ---------------- model sub-collections ---------------- */
+
+	/** The make for a product name: "Apple", "Samsung", "Google"... (from the LCD make list). */
+	public static function brand_for( $name ) {
+		$make = self::lcd_make( $name );
+		if ( ! $make ) {
+			return '';
+		}
+		return in_array( $make, array( 'IPHONE', 'IPAD', 'APPLEOTHER' ), true ) ? 'Apple' : $make;
+	}
+
+	/** The phone/tablet models a part is for: "Battery For iPad 3 / iPad 4 (Premium)" -> ["iPad 3", "iPad 4"] (at most 3). */
+	public static function models_from_name( $name ) {
+		$n = self::decode( strip_tags( (string) $name ) );
+		if ( ! preg_match( '/\bfor\s+(.+)$/i', $n, $m ) ) {
+			return array();
+		}
+		$out = array();
+		foreach ( preg_split( '/\s+\/\s+|,|\s+&\s+|\s+and\s+/u', $m[1] ) as $model ) {
+			$model = preg_replace( '/\([^)]*\)?/u', ' ', $model );
+			$model = preg_replace( '/\b(refurbished|aftermarket|genuine|oem|premium|service pack|all colou?rs|with|without|frame)\b.*$/iu', '', $model );
+			$model = trim( preg_replace( '/\s+/u', ' ', $model ), " -.,;" );
+			if ( '' === $model || mb_strlen( $model ) > 40 || ! preg_match( '/\d|plus|pro|max|mini|air|note|edge|lite|ultra|fold|flip/i', $model )
+				|| preg_match( '/\b(most|all|universal|various|multiple|phones?|tablets?|devices?)\b/i', $model ) ) {
+				continue;
+			}
+			$out[] = $model;
+			if ( count( $out ) >= 3 ) {
+				break;
+			}
+		}
+		return $out;
+	}
+
+	/**
+	 * Model sub-collections: "Apple iPhone 6 Spare Parts" (under the brand's spare parts) and
+	 * "Apple iPhone 6 LCD Assembly Screens & Digitisers" (under the make's LCD collection).
+	 */
+	public static function model_tags( $name, array $tags ) {
+		$out   = array();
+		$brand = self::brand_for( $name );
+		if ( '' === $brand ) {
+			return $out;
+		}
+		$parts = in_array( 'Spare Parts', $tags, true ) && ! in_array( 'Pre-Owned Devices', $tags, true );
+		$lcd   = (bool) self::lcd_tags( $name );
+		foreach ( self::models_from_name( $name ) as $model ) {
+			$full = str_replace( ',', '', 0 === stripos( $model, $brand ) ? $model : $brand . ' ' . $model );
+			if ( $parts ) {
+				$out[] = $full . ' Spare Parts';
+			}
+			if ( $lcd ) {
+				$out[] = $full . ' ' . self::LCD_PARENT;
+			}
+		}
+		return $out;
+	}
+
 	/* ---------------- SEO (same as the Rank Math rules) ---------------- */
 
 	public static function short_words( $name ) {

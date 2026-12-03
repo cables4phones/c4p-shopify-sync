@@ -380,6 +380,7 @@ final class C4P_Engine {
 			}
 		}
 		$tags = array_merge( $tags, C4P_Rules::lcd_tags( $name ) );
+		$tags = array_merge( $tags, C4P_Rules::model_tags( $name, $tags ) );
 		$tags = array_map(
 			function ( $t ) {
 				return trim( str_replace( ',', '', $t ) ); // Shopify tags cannot hold commas
@@ -892,8 +893,9 @@ final class C4P_Engine {
 		} else {
 			$add = C4P_Rules::best_categories( $title );
 		}
-		// 2. LCD screens + seals also in the make's LCD collection.
+		// 2. LCD screens + seals also in the make's LCD collection; parts and screens in their model's sub-collection.
 		$add = array_merge( $add, C4P_Rules::lcd_tags( $title ) );
+		$add = array_merge( $add, C4P_Rules::model_tags( $title, array_merge( $tags, $add ) ) );
 		$add = array_values( array_diff( array_unique( $add ), $tags ) );
 		$coll = null;
 		if ( $add ) {

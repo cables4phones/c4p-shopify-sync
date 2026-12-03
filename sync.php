@@ -46,6 +46,20 @@ if ( 'test' === $cmd ) {
 		$ms  = new C4P_MobileSentrix( $c4p_cfg, $c4p_data );
 		$res = $ms->get( 'categories' );
 		echo 'MobileSentrix OK: ' . count( (array) $res ) . " top-level categories\n"; // phpcs:ignore
+		// A few products, to show the download works (nothing is changed in Shopify).
+		$rules = new C4P_Rules( $c4p_cfg );
+		list( $recs, $info ) = C4P_MobileSentrix::split_records( $ms->get( 'products', array( 'limit' => 5, 'page' => 1, 'pageinfo' => 1 ) ) );
+		echo 'MobileSentrix products available: ' . ( isset( $info['total_pages'] ) ? '~' . ( (int) $info['total_pages'] * 5 ) : '?' ) . "\n"; // phpcs:ignore
+		foreach ( $recs as $r ) {
+			printf( // phpcs:ignore
+				"  - %s | %s | your cost £%s -> sell £%s | stock %s\n",
+				isset( $r['sku'] ) ? $r['sku'] : '?',
+				isset( $r['name'] ) ? $r['name'] : '?',
+				number_format( $rules->source_cost( $r ), 2 ),
+				(string) $rules->compute_price( $r ),
+				var_export( $rules->stock_qty( $r ), true )
+			);
+		}
 	} catch ( Throwable $e ) {
 		$ok = false;
 		echo 'MobileSentrix FAILED: ' . $e->getMessage() . "\n"; // phpcs:ignore

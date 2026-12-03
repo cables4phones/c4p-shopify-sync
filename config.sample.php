@@ -48,7 +48,9 @@ return array(
 	'daily_hour'      => 3,             // start the daily run after this hour (UK time)
 	'timezone'        => 'Europe/London',
 	'weight_unit'     => 'KILOGRAMS',   // the unit MobileSentrix weights are in: KILOGRAMS | GRAMS | POUNDS | OUNCES
-	'tidy_all'        => true,          // also tidy products added to Shopify any other way (categories, SEO, alt text)
+	'tidy_all'        => true,
+	// Website category descriptions (compatible models) are copied onto the matching collections.
+	'wp_categories_url' => 'https://cables4phones.com/wp-json/wc/store/v1/products/categories',          // also tidy products added to Shopify any other way (categories, SEO, alt text)
 
 	// MobileSentrix top-level category id => the collection it belongs under (same as the plugin's root map).
 	'root_map'        => array(

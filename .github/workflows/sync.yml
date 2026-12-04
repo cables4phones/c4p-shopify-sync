@@ -36,7 +36,7 @@ jobs:
           MS_CONSUMER_SECRET: ${{ secrets.MS_CONSUMER_SECRET }}
           MS_ACCESS_TOKEN: ${{ secrets.MS_ACCESS_TOKEN }}
           MS_ACCESS_TOKEN_SECRET: ${{ secrets.MS_ACCESS_TOKEN_SECRET }}
-          C4P_MAX_SECONDS: "19800"
+          C4P_MAX_SECONDS: "16200"
         run: |
           MODE="${{ github.event.inputs.mode }}"
           if [ -z "$MODE" ] || [ "$MODE" = "auto" ]; then MODE=""; fi
@@ -47,6 +47,13 @@ jobs:
           rm -f data/shopify_token.json data/ms_token.json data/lock data/*.tmp
           git config user.name "c4p-sync"
           git config user.email "c4p-sync@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Sync progress $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push || (git pull --rebase && git push)
+          # Put this run's data on top of the newest version of the repository (code changes made meanwhile are kept).
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q origin/main
+            git add data
+            git diff --cached --quiet && break
+            git commit -q -m "Sync progress $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && break
+            sleep 5
+          done

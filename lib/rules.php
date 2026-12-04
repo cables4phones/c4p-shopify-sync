@@ -364,6 +364,16 @@ final class C4P_Rules {
 			}
 			return $out;
 		}
+		// Apple ranges straight under Board Components (iPhone, iPad, MacBook...) go under one Apple category.
+		if ( count( $raw ) >= 2 && 'Board Components' === $root && preg_match( '/^(iphone|ipad|macbook|imac|ipod|apple watch|watch|airpods)$/i', $raw[1] ) ) {
+			$range = preg_match( '/^macbook$/i', $raw[1] ) ? 'MacBook' : $raw[1];
+			$out   = array( $root, 'Apple ' . $root, 'Apple ' . $range . ' ' . $root );
+			if ( count( $raw ) >= 3 ) {
+				$model = $raw[ count( $raw ) - 1 ];
+				$out[] = str_replace( ',', '', 0 === stripos( $model, 'apple' ) ? $model : 'Apple ' . $model ) . ' ' . $root;
+			}
+			return $out;
+		}
 		if ( count( $raw ) < 3 || ! preg_match( '/^others?$/i', $raw[1] ) ) {
 			return $labels;
 		}

@@ -462,7 +462,7 @@ final class C4P_Engine {
 		}
 		$mut = 'mutation($input: CollectionInput!) { collectionCreate(input: $input) { collection { id handle } userErrors { field message } } }';
 		$d   = $this->sh->gql( $mut, array( 'input' => $input ) );
-		if ( $smart && ! empty( $d['collectionCreate']['userErrors'] ) && false !== stripos( json_encode( $d['collectionCreate']['userErrors'] ), 'limit' ) ) {
+		if ( $smart && ! empty( $d['collectionCreate']['userErrors'] ) && preg_match( '/limit|maximum number|cannot create more/i', json_encode( $d['collectionCreate']['userErrors'] ) ) ) {
 			$this->state['smart_count'] = 99999; // automatic-collection limit reached: manual from now on
 			$smart                      = false;
 			unset( $input['ruleSet'] );
@@ -563,7 +563,12 @@ final class C4P_Engine {
 	private function attach_collections( $tags, $product_gid ) {
 		$last = null;
 		foreach ( $tags as $t ) {
-			$c = $this->ensure_collection( $t );
+			try {
+				$c = $this->ensure_collection( $t );
+			} catch ( Throwable $e ) {
+				$this->log( 'Collection "' . $t . '" skipped: ' . substr( $e->getMessage(), 0, 160 ) );
+				continue;
+			}
 			if ( $c['manual'] && $product_gid ) {
 				$d = $this->sh->gql(
 					'mutation($id: ID!, $p: [ID!]!) { collectionAddProducts(id: $id, productIds: $p) { userErrors { field message } } }',

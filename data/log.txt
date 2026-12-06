@@ -3998,682 +3998,280 @@
 2026-12-04 14:39:56 UTC Tidy Microphone Flex Cable For iPad 2: Create collection Apple iPad 2 Spare Parts failed: You have reached the maximum number of collections (5000); collectionSourceCollections.collectionSource.base: Collection source collections collection source cannot create more than 5000 sources with conditions per shop
 2026-12-04 14:39:57 UTC Tidy OLED Assembly Without Frame For LG G8s ThinQ (Refurbished) (All Colors): Create collection LG G8s ThinQ Spare Parts failed: You have reached the maximum number of collections (5000); collectionSourceCollections.collectionSource.base: Collection source collections collection source cannot create more than 5000 sources with conditions per shop
 2026-12-04 14:39:57 UTC Tidy OLED Assembly With Frame For LG G8S ThinQ (Refurbished) (Mirror Black): Create collection LG G8S ThinQ Spare Parts failed: You have reached the maximum number of collections (5000); collectionSourceCollections.collectionSource.base: Collection source collections collection source cannot create more than 5000 sources with conditions per shop
-2026-12-05 23:00:06 UTC Created collection: Samsung Galaxy A20e LCD Assembly Screens & Digitisers
-2026-12-05 23:00:26 UTC Created collection: Motorola G7 Supra Spare Parts
-2026-12-05 23:00:34 UTC Created collection: Apple iPad Pro 10.5"/ Pro 12.9" 1st Gen Spare Parts
-2026-12-05 23:00:35 UTC Created collection: Apple iPad 7/ iPad 8/ iPad 9 Spare Parts
-2026-12-05 23:00:37 UTC Created collection: Apple Air 1 Spare Parts
-2026-12-05 23:00:48 UTC Created collection: Samsung Galaxy A90 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:00:56 UTC Created collection: Samsung Galaxy A20s LCD Assembly Screens & Digitisers
-2026-12-05 23:01:02 UTC Created collection: LG V30 Spare Parts
-2026-12-05 23:01:30 UTC Created collection: BLU Grand M2 Spare Parts
-2026-12-05 23:01:32 UTC Created collection: BLU G190EQ) Spare Parts
-2026-12-05 23:01:35 UTC Created collection: Samsung S10 Spare Parts
-2026-12-05 23:02:01 UTC Created collection: Samsung Galaxy S20 4G LCD Assembly Screens & Digitisers
-2026-12-05 23:02:19 UTC Created collection: Samsung Galaxy Tab A 10.5" LCD Assembly Screens & Digitisers
-2026-12-05 23:02:21 UTC Created collection: Samsung T595 LCD Assembly Screens & Digitisers
-2026-12-05 23:02:22 UTC Created collection: Samsung T597) LCD Assembly Screens & Digitisers
-2026-12-05 23:02:31 UTC Created collection: Microsoft Surface Pro 3 Spare Parts
-2026-12-05 23:02:32 UTC Created collection: Microsoft Pro 4 Spare Parts
-2026-12-05 23:02:35 UTC Created collection: Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers
-2026-12-05 23:02:35 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:02:36 UTC Created collection: Samsung T515 LCD Assembly Screens & Digitisers
-2026-12-05 23:02:38 UTC Created collection: Samsung T517) LCD Assembly Screens & Digitisers
-2026-12-05 23:02:47 UTC Created collection: LG V60 ThinQ 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:02:56 UTC Created collection: Apple iPod Touch 5 Spare Parts
-2026-12-05 23:02:57 UTC Created collection: Apple Touch 6 Spare Parts
-2026-12-05 23:02:59 UTC Created collection: Apple Touch 7 Spare Parts
-2026-12-05 23:03:02 UTC Created collection: LG Q70 LCD Assembly Screens & Digitisers
-2026-12-05 23:03:14 UTC Created collection: Microsoft Pro 7 Spare Parts
-2026-12-05 23:03:25 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:03:30 UTC Created collection: Xiaomi Note 10 Spare Parts
-2026-12-05 23:03:37 UTC Created collection: Xiaomi Note 10 Pro Spare Parts
-2026-12-05 23:03:39 UTC Created collection: Xiaomi CC9 Pro Spare Parts
-2026-12-05 23:03:48 UTC Created collection: Microsoft Surface Pro 7 LCD Assembly Screens & Digitisers
-2026-12-05 23:03:56 UTC Created collection: Apple MacBook 13" A1342 Spare Parts
-2026-12-05 23:04:00 UTC Created collection: Apple Watch Series 5 LCD Assembly Screens & Digitisers
-2026-12-05 23:04:00 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:04:01 UTC Created collection: Apple 2nd Gen) LCD Assembly Screens & Digitisers
-2026-12-05 23:04:04 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:04:06 UTC Created collection: Samsung 295) Spare Parts
-2026-12-05 23:04:21 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:04:21 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-05 23:04:22 UTC Created collection: Apple A2251 LCD Assembly Screens & Digitisers
-2026-12-05 23:04:25 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:04:25 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-05 23:04:32 UTC Created collection: Samsung Galaxy A30 LCD Assembly Screens & Digitisers
-2026-12-05 23:04:49 UTC Created collection: Apple iPad Mini 5 LCD Assembly Screens & Digitisers
-2026-12-05 23:04:54 UTC Created collection: Apple iPad Mini 1 LCD Assembly Screens & Digitisers
-2026-12-05 23:04:56 UTC Created collection: Apple iPad Mini 2 LCD Assembly Screens & Digitisers
-2026-12-05 23:05:02 UTC Created collection: Microsoft Surface Book 1 13.5" Spare Parts
-2026-12-05 23:05:09 UTC Created collection: Apple iPad Mini 3 LCD Assembly Screens & Digitisers
-2026-12-05 23:05:18 UTC Created collection: Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers
-2026-12-05 23:05:23 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:05:23 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-05 23:05:29 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:05:29 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-05 23:05:40 UTC Created collection: Apple MacBook Pro 15" A1707 LCD Assembly Screens & Digitisers
-2026-12-05 23:05:49 UTC Created collection: Lenovo IdeaPad 330 15.6" Spare Parts
-2026-12-05 23:05:51 UTC Created collection: Lenovo 1920*1080) Spare Parts
-2026-12-05 23:05:53 UTC Created collection: Lenovo 1366x768) Spare Parts
-2026-12-05 23:05:55 UTC Created collection: LG Q31 Spare Parts
-2026-12-05 23:05:58 UTC Created collection: LG V50s ThinQ 5G Spare Parts
-2026-12-05 23:06:07 UTC Created collection: Samsung A71 5G UW Spare Parts
-2026-12-05 23:06:08 UTC Created collection: Samsung A71 5G UW LCD Assembly Screens & Digitisers
-2026-12-05 23:06:19 UTC Created collection: Samsung A015F) Spare Parts
-2026-12-05 23:06:21 UTC Created collection: Samsung A015F) LCD Assembly Screens & Digitisers
-2026-12-05 23:06:24 UTC Created collection: OnePlus 8 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:06:27 UTC Created collection: LG Stylo 6 LCD Assembly Screens & Digitisers
-2026-12-05 23:06:28 UTC Created collection: LG K71 LCD Assembly Screens & Digitisers
-2026-12-05 23:06:35 UTC Created collection: Samsung Galaxy J5 Spare Parts
-2026-12-05 23:06:36 UTC Created collection: Samsung Galaxy J5 LCD Assembly Screens & Digitisers
-2026-12-05 23:06:38 UTC Created collection: Samsung Pro Spare Parts
-2026-12-05 23:06:39 UTC Created collection: Samsung Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:06:44 UTC Created collection: Samsung M11 Spare Parts
-2026-12-05 23:06:46 UTC Created collection: Samsung M11 LCD Assembly Screens & Digitisers
-2026-12-05 23:06:48 UTC Created collection: Samsung Galaxy A30s LCD Assembly Screens & Digitisers
-2026-12-05 23:06:51 UTC Created collection: Samsung Galaxy A40 LCD Assembly Screens & Digitisers
-2026-12-05 23:07:05 UTC Created collection: Samsung A115M Spare Parts
-2026-12-05 23:07:06 UTC Created collection: Samsung A115M LCD Assembly Screens & Digitisers
-2026-12-05 23:07:08 UTC Created collection: BlackBerry Alcatel 3V Spare Parts
-2026-12-05 23:07:10 UTC Created collection: BlackBerry 2019) Spare Parts
-2026-12-05 23:07:20 UTC Created collection: Apple Air 5/4 /Pro 12.9" 5th/6th Gen Spare Parts
-2026-12-05 23:07:24 UTC Created collection: Samsung Galaxy A10 LCD Assembly Screens & Digitisers
-2026-12-05 23:07:26 UTC Created collection: Samsung M10 Spare Parts
-2026-12-05 23:07:27 UTC Created collection: Samsung M10 LCD Assembly Screens & Digitisers
-2026-12-05 23:07:31 UTC Created collection: LG G4 Spare Parts
-2026-12-05 23:07:37 UTC Created collection: LG G4 LCD Assembly Screens & Digitisers
-2026-12-05 23:07:45 UTC Created collection: Huawei Mate 20 Spare Parts
-2026-12-05 23:07:46 UTC Created collection: Huawei Mate 20 LCD Assembly Screens & Digitisers
-2026-12-05 23:08:05 UTC Created collection: Asus 2017) Spare Parts
-2026-12-05 23:08:30 UTC Created collection: Apple iPad 8 /iPad 9 Spare Parts
-2026-12-05 23:08:51 UTC Created collection: ZTE Blade Z Max Spare Parts
-2026-12-05 23:08:55 UTC Created collection: Samsung S20 5G UW Verizon Spare Parts
-2026-12-05 23:09:09 UTC Created collection: Microsoft Book 2 13.5" Spare Parts
-2026-12-05 23:09:15 UTC Created collection: Microsoft Surface Book 2 15" Spare Parts
-2026-12-05 23:09:16 UTC Created collection: Microsoft Surface Book 3 15" Spare Parts
-2026-12-05 23:09:19 UTC Created collection: Apple Air 4 Spare Parts
-2026-12-05 23:09:20 UTC Created collection: Apple Air 4 LCD Assembly Screens & Digitisers
-2026-12-05 23:09:29 UTC Created collection: OnePlus OPPO Reno 3 Pro 5G Spare Parts
-2026-12-05 23:09:30 UTC Created collection: OnePlus OPPO Reno 3 Pro 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:09:32 UTC Created collection: Apple 4V) Spare Parts
-2026-12-05 23:09:34 UTC Created collection: Apple RJK0332DP Spare Parts
-2026-12-05 23:09:36 UTC Created collection: Apple RJK0332D Spare Parts
-2026-12-05 23:09:37 UTC Created collection: Apple RJK0332 Spare Parts
-2026-12-05 23:09:39 UTC Created collection: Apple MacBooks :TQFN10L : QFN-10 Pin) Spare Parts
-2026-12-05 23:09:42 UTC Created collection: Apple CY8C24794-24L Spare Parts
-2026-12-05 23:09:43 UTC Created collection: Apple CY8C24794-24LTXI: QFN-56 Pin) Spare Parts
-2026-12-05 23:09:45 UTC Created collection: Apple 6808N: QFN-40 Pin) Spare Parts
-2026-12-05 23:09:48 UTC Created collection: Apple MacBook Pro 15" Spare Parts
-2026-12-05 23:09:50 UTC Created collection: Apple 17" A1286 Spare Parts
-2026-12-05 23:09:51 UTC Created collection: Apple A1297 Spare Parts
-2026-12-05 23:09:53 UTC Created collection: Apple 15" A1370 Spare Parts
-2026-12-05 23:09:56 UTC Created collection: Apple Penryn MacBook Pro Spare Parts
-2026-12-05 23:09:58 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:09:59 UTC Created collection: Apple 17" A1278 Spare Parts
-2026-12-05 23:10:01 UTC Created collection: Apple Notebooks Spare Parts
-2026-12-05 23:10:06 UTC Created collection: Apple SLG3NB148A Spare Parts
-2026-12-05 23:10:07 UTC Created collection: Apple SLG3NB148V Spare Parts
-2026-12-05 23:10:09 UTC Created collection: Apple 148CV: U2600 Spare Parts
-2026-12-05 23:10:11 UTC Created collection: Apple 13" AA1465 Spare Parts
-2026-12-05 23:10:13 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:10:14 UTC Created collection: Apple CSD58873D Spare Parts
-2026-12-05 23:10:16 UTC Created collection: Apple 58873D: QFN-8 Pin) Spare Parts
-2026-12-05 23:10:18 UTC Created collection: Apple 820-00244 Spare Parts
-2026-12-05 23:10:19 UTC Created collection: Apple U3755 Spare Parts
-2026-12-05 23:10:22 UTC Created collection: Apple CD3301: QFN-36 Pin) Spare Parts
-2026-12-05 23:10:26 UTC Created collection: Apple MacBook 12" Spare Parts
-2026-12-05 23:10:27 UTC Created collection: Apple 15" A1534 Spare Parts
-2026-12-05 23:10:31 UTC Created collection: Apple CD3301B: QFN-36 Pin) Spare Parts
-2026-12-05 23:10:34 UTC Created collection: Apple 3148CV Spare Parts
-2026-12-05 23:10:36 UTC Created collection: Apple 148CV: U1900: QFN-16 Pin) Spare Parts
-2026-12-05 23:10:38 UTC Created collection: Apple 3149V: QFN-16 Pin) Spare Parts
-2026-12-05 23:10:40 UTC Created collection: Apple SLG4AP016V : QFN-8 Pin) Spare Parts
-2026-12-05 23:10:43 UTC Created collection: Apple SLG5AP1443VT Spare Parts
-2026-12-05 23:10:44 UTC Created collection: Apple SLG5AP1443VTR Spare Parts
-2026-12-05 23:10:46 UTC Created collection: Apple 5AP1443 F5A FRW Fxx :U8680 Spare Parts
-2026-12-05 23:10:48 UTC Created collection: Apple J8300: 42 Pin) Spare Parts
-2026-12-05 23:10:50 UTC Created collection: Apple 25L12873FM2I-10G Spare Parts
-2026-12-05 23:10:51 UTC Created collection: Apple MX25L12873F Spare Parts
-2026-12-05 23:10:53 UTC Created collection: Apple 25L12873F 16MB: SOP-8 Pin) Spare Parts
-2026-12-05 23:10:55 UTC Created collection: Apple MAX15119: QFN-48 Pin Spare Parts
-2026-12-05 23:10:57 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:10:59 UTC Created collection: Apple 820-00244: QFN-8 Pin) Spare Parts
-2026-12-05 23:11:04 UTC Created collection: Apple Pro 13" A1534 Spare Parts
-2026-12-05 23:11:07 UTC Created collection: Apple EMC1704-2 Spare Parts
-2026-12-05 23:11:08 UTC Created collection: Apple EMC1704 Spare Parts
-2026-12-05 23:11:09 UTC Created collection: Apple 1704-2:QFN-16 Pin) Spare Parts
-2026-12-05 23:11:12 UTC Created collection: Apple ERBRE4R00V: 32V dc Spare Parts
-2026-12-05 23:11:13 UTC Created collection: Apple 4A) Spare Parts
-2026-12-05 23:11:15 UTC Created collection: Apple U4400: QFN-20 Pin) Spare Parts
-2026-12-05 23:11:19 UTC Created collection: Apple LT3470AEDDB Spare Parts
-2026-12-05 23:11:21 UTC Created collection: Apple LT3470A Spare Parts
-2026-12-05 23:11:22 UTC Created collection: Apple LDPR:U7090 Spare Parts
-2026-12-05 23:11:26 UTC Created collection: Apple 15" A1502 Spare Parts
-2026-12-05 23:11:27 UTC Created collection: Apple A1398 Spare Parts
-2026-12-05 23:11:30 UTC Created collection: Apple L16A: QFN-48 Pin) Spare Parts
-2026-12-05 23:11:32 UTC Created collection: Apple U7860 Spare Parts
-2026-12-05 23:11:33 UTC Created collection: Apple U7865 Spare Parts
-2026-12-05 23:11:35 UTC Created collection: Apple SN75LVCP600: QFN-8 Pin) Spare Parts
-2026-12-05 23:11:37 UTC Created collection: Apple CD3211A1 Spare Parts
-2026-12-05 23:11:39 UTC Created collection: Apple CD3211: QFN-20 Pin) Spare Parts
-2026-12-05 23:11:41 UTC Created collection: Apple MacBook 11" Spare Parts
-2026-12-05 23:11:42 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:11:43 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:11:44 UTC Created collection: Apple Pro 13" A1465 Spare Parts
-2026-12-05 23:11:47 UTC Created collection: Apple MAX17511GTL: 820-2915-A Spare Parts
-2026-12-05 23:11:48 UTC Created collection: Apple B: QFN-40 Pin) Spare Parts
-2026-12-05 23:11:50 UTC Created collection: Apple ISL8009B Spare Parts
-2026-12-05 23:11:51 UTC Created collection: Apple 8009B Spare Parts
-2026-12-05 23:11:53 UTC Created collection: Apple 8009 Spare Parts
-2026-12-05 23:11:57 UTC Created collection: Apple ISL208Z Spare Parts
-2026-12-05 23:11:58 UTC Created collection: Apple 208Z: QFN-8 Pin) Spare Parts
-2026-12-05 23:12:02 UTC Created collection: Apple ISL9504B Spare Parts
-2026-12-05 23:12:03 UTC Created collection: Apple ISL9504 Spare Parts
-2026-12-05 23:12:05 UTC Created collection: Apple ISL9504CRZ : QFN-48 pin) Spare Parts
-2026-12-05 23:12:07 UTC Created collection: Apple MacBook 13" Spare Parts
-2026-12-05 23:12:08 UTC Created collection: Apple 15" A1342 Spare Parts
-2026-12-05 23:12:10 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:12:13 UTC Created collection: Apple TPS22920: DSBGA-8 Pin) Spare Parts
-2026-12-05 23:12:16 UTC Created collection: Apple TPS22924 Spare Parts
-2026-12-05 23:12:17 UTC Created collection: Apple 22924: DSBGA-6 Pin) Spare Parts
-2026-12-05 23:12:19 UTC Created collection: Apple L9000:220-0HM:0805) Spare Parts
-2026-12-05 23:12:21 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:12:22 UTC Created collection: Apple MacBook Pro Retina 13" Spare Parts
-2026-12-05 23:12:25 UTC Created collection: Apple 87330D Spare Parts
-2026-12-05 23:12:26 UTC Created collection: Apple 873300 Spare Parts
-2026-12-05 23:12:27 UTC Created collection: Apple 87330Q Spare Parts
-2026-12-05 23:12:30 UTC Created collection: Apple SN0903048 Spare Parts
-2026-12-05 23:12:31 UTC Created collection: Apple R33V: U5010: QFN-8 Pin) Spare Parts
-2026-12-05 23:12:34 UTC Created collection: Apple TPS51211 Spare Parts
-2026-12-05 23:12:35 UTC Created collection: Apple S51211: QFN-10 Pin) Spare Parts
-2026-12-05 23:12:37 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:12:39 UTC Created collection: Apple MacBook Unibody 13" Spare Parts
-2026-12-05 23:12:40 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:12:41 UTC Created collection: Apple 17" Spare Parts
-2026-12-05 23:12:44 UTC Created collection: Apple ISL62882C Spare Parts
-2026-12-05 23:12:45 UTC Created collection: Apple ISL62882CH Spare Parts
-2026-12-05 23:12:47 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:12:49 UTC Created collection: Apple TPS62510DRCR: BQA SON-10 Pin) Spare Parts
-2026-12-05 23:12:51 UTC Created collection: Apple TPS720105 Spare Parts
-2026-12-05 23:12:52 UTC Created collection: Apple 720105 Spare Parts
-2026-12-05 23:12:54 UTC Created collection: Apple ODC: SON-6 Pin) Spare Parts
-2026-12-05 23:12:56 UTC Created collection: Apple U4450: QFN-32 Pin) Spare Parts
-2026-12-05 23:12:59 UTC Created collection: TCL 10L LCD Assembly Screens & Digitisers
-2026-12-05 23:13:00 UTC Created collection: TCL T1 Lite Spare Parts
-2026-12-05 23:13:02 UTC Created collection: TCL T1 Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:13:08 UTC Created collection: Huawei P30 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:13:13 UTC Created collection: LG K40S Spare Parts
-2026-12-05 23:13:14 UTC Created collection: LG Premier Pro Plus Spare Parts
-2026-12-05 23:13:19 UTC Created collection: Samsung Galaxy A21s LCD Assembly Screens & Digitisers
-2026-12-05 23:13:24 UTC Created collection: Samsung Galaxy A20 LCD Assembly Screens & Digitisers
-2026-12-05 23:13:31 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:13:36 UTC Created collection: LG K51 LCD Assembly Screens & Digitisers
-2026-12-05 23:13:37 UTC Created collection: LG Q51 Spare Parts
-2026-12-05 23:13:38 UTC Created collection: LG Q51 LCD Assembly Screens & Digitisers
-2026-12-05 23:13:40 UTC Created collection: LG K50s Spare Parts
-2026-12-05 23:13:42 UTC Created collection: LG K50s LCD Assembly Screens & Digitisers
-2026-12-05 23:13:50 UTC Created collection: Microsoft Pro 5 Spare Parts
-2026-12-05 23:13:55 UTC Created collection: Samsung Galaxy M11 Spare Parts
-2026-12-05 23:13:56 UTC Created collection: Samsung Galaxy M11 LCD Assembly Screens & Digitisers
-2026-12-05 23:14:21 UTC Created collection: Xiaomi MDG2 Spare Parts
-2026-12-05 23:14:23 UTC Created collection: Xiaomi Mi A1 /Redmi Note 5A Spare Parts
-2026-12-05 23:14:24 UTC Created collection: Xiaomi Redmi S2 Spare Parts
-2026-12-05 23:14:26 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:14:31 UTC Created collection: Huawei P20 Pro Spare Parts
-2026-12-05 23:14:58 UTC Created collection: LG K61 LCD Assembly Screens & Digitisers
-2026-12-05 23:15:07 UTC Created collection: Samsung Galaxy A10s LCD Assembly Screens & Digitisers
-2026-12-05 23:15:09 UTC Created collection: Samsung Galaxy A50 LCD Assembly Screens & Digitisers
-2026-12-05 23:15:13 UTC Created collection: Microsoft Version 2: LP123WQ2) Spare Parts
-2026-12-05 23:15:15 UTC Created collection: Microsoft Version 2: LP123WQ2) LCD Assembly Screens & Digitisers
-2026-12-05 23:15:17 UTC Created collection: Huawei MediaPad T3 10" 2017 Spare Parts
-2026-12-05 23:15:18 UTC Created collection: Huawei MediaPad T3 10" 2017 LCD Assembly Screens & Digitisers
-2026-12-05 23:15:20 UTC Created collection: Huawei Mate 20X Spare Parts
-2026-12-05 23:15:22 UTC Created collection: Huawei Honor Note 10 Spare Parts
-2026-12-05 23:15:23 UTC Created collection: Huawei Honor 8X Max Spare Parts
-2026-12-05 23:15:25 UTC Created collection: Huawei P10 Lite Spare Parts
-2026-12-05 23:15:29 UTC Created collection: Samsung Galaxy J2 Pure LCD Assembly Screens & Digitisers
-2026-12-05 23:15:53 UTC Created collection: Asus ZenFone 6 Spare Parts
-2026-12-05 23:15:54 UTC Created collection: Asus ZenFone 6 LCD Assembly Screens & Digitisers
-2026-12-05 23:15:56 UTC Created collection: Asus 2019) Spare Parts
-2026-12-05 23:15:57 UTC Created collection: Asus 2019) LCD Assembly Screens & Digitisers
-2026-12-05 23:16:03 UTC Created collection: Samsung Galaxy Note 20 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:16:06 UTC Created collection: Apple 13" A1465 Spare Parts
-2026-12-05 23:16:10 UTC Created collection: Apple PP3V42: MAX77596ETBB+: DFN-10 Pin) Spare Parts
-2026-12-05 23:16:13 UTC Created collection: Apple 2V: CASE B2) Spare Parts
-2026-12-05 23:16:17 UTC Created collection: Apple 5V: TPS22924BYZZR: 3.6V/2A: BGA-6 Pin) Spare Parts
-2026-12-05 23:16:29 UTC Created collection: Apple PP3V42: MAX77596ETBC+: DFN-10 Pin) Spare Parts
-2026-12-05 23:16:31 UTC Created collection: Apple 5V: TPS51220 Spare Parts
-2026-12-05 23:16:32 UTC Created collection: Apple 51220R: QFN-32 Pin) Spare Parts
-2026-12-05 23:16:36 UTC Created collection: Apple 15" A1278 Spare Parts
-2026-12-05 23:16:37 UTC Created collection: Apple A1286 Spare Parts
-2026-12-05 23:16:55 UTC Created collection: Apple Early 2011 Spare Parts
-2026-12-05 23:16:56 UTC Created collection: Apple Late 2011) Spare Parts
-2026-12-05 23:17:03 UTC Created collection: Samsung Galaxy Tab A 9.7" Spare Parts
-2026-12-05 23:17:04 UTC Created collection: Samsung T555) Spare Parts
-2026-12-05 23:17:30 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:17:55 UTC Created collection: Motorola G7 Play Spare Parts
-2026-12-05 23:17:57 UTC Created collection: Samsung S20 4G Spare Parts
-2026-12-05 23:18:00 UTC Created collection: Microsoft Surface Go 2 LCD Assembly Screens & Digitisers
-2026-12-05 23:18:02 UTC Created collection: Microsoft 1926 LCD Assembly Screens & Digitisers
-2026-12-05 23:18:03 UTC Created collection: Microsoft 1927) LCD Assembly Screens & Digitisers
-2026-12-05 23:18:10 UTC Created collection: Google Pixel 3 Series Spare Parts
-2026-12-05 23:18:11 UTC Created collection: Google 4 Series Spare Parts
-2026-12-05 23:18:12 UTC Created collection: Google 5 Series Spare Parts
-2026-12-05 23:18:16 UTC Created collection: Samsung Galaxy J6 Plus Spare Parts
-2026-12-05 23:18:17 UTC Created collection: Samsung Galaxy J6 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:18:19 UTC Created collection: Samsung J4 Plus Spare Parts
-2026-12-05 23:18:20 UTC Created collection: Samsung J4 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:18:33 UTC Created collection: Microsoft Surface Pro X 13" LCD Assembly Screens & Digitisers
-2026-12-05 23:18:51 UTC Created collection: Samsung Galaxy A2 Core Spare Parts
-2026-12-05 23:18:53 UTC Created collection: Samsung Galaxy A2 Core LCD Assembly Screens & Digitisers
-2026-12-05 23:18:56 UTC Created collection: Apple L3340) Spare Parts
-2026-12-05 23:19:04 UTC Created collection: Apple 12 Series Spare Parts
-2026-12-05 23:19:06 UTC Created collection: Apple L3302 Spare Parts
-2026-12-05 23:19:08 UTC Created collection: Apple L3303 Spare Parts
-2026-12-05 23:19:16 UTC Created collection: LG Premier Pro Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:19:17 UTC Created collection: LG Harmony 4 Expression Plus 3 Spare Parts
-2026-12-05 23:19:18 UTC Created collection: LG Harmony 4 Expression Plus 3 LCD Assembly Screens & Digitisers
-2026-12-05 23:19:20 UTC Created collection: LG K41 Spare Parts
-2026-12-05 23:19:21 UTC Created collection: LG K41 LCD Assembly Screens & Digitisers
-2026-12-05 23:19:28 UTC Created collection: Samsung Tab S6 Lite Spare Parts
-2026-12-05 23:19:29 UTC Created collection: Samsung Tab S6 Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:19:42 UTC Created collection: Apple Pro 16" A1990 Spare Parts
-2026-12-05 23:19:43 UTC Created collection: Apple A2141 Spare Parts
-2026-12-05 23:19:47 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:19:56 UTC Created collection: Samsung Galaxy Note 20 Ultra 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:19:58 UTC Created collection: Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers
-2026-12-05 23:20:10 UTC Created collection: Apple Watch Series 6 LCD Assembly Screens & Digitisers
-2026-12-05 23:20:53 UTC Created collection: Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers
-2026-12-05 23:20:56 UTC Created collection: Apple Early 2008 Spare Parts
-2026-12-05 23:20:57 UTC Created collection: Apple Early 2009 Spare Parts
-2026-12-05 23:21:04 UTC Created collection: Microsoft Surface Pro Spare Parts
-2026-12-05 23:21:24 UTC Created collection: Huawei Honor 9X Spare Parts
-2026-12-05 23:21:44 UTC Created collection: Samsung Galaxy A01 Core LCD Assembly Screens & Digitisers
-2026-12-05 23:21:50 UTC Created collection: LG X520 ) Spare Parts
-2026-12-05 23:21:52 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:22:17 UTC Created collection: Apple 13" A1370 A1369 Spare Parts
-2026-12-05 23:22:52 UTC Created collection: Apple MacBook Pro 13" A2338 M1// A2289 Spare Parts
-2026-12-05 23:23:01 UTC Created collection: Huawei Pro Spare Parts
-2026-12-05 23:23:02 UTC Created collection: Huawei 20S Spare Parts
-2026-12-05 23:23:04 UTC Created collection: Huawei P8 Spare Parts
-2026-12-05 23:23:05 UTC Created collection: Huawei P9 Lite Spare Parts
-2026-12-05 23:23:07 UTC Created collection: Huawei Honor Y5 Spare Parts
-2026-12-05 23:23:09 UTC Created collection: Huawei 30 Pro Spare Parts
-2026-12-05 23:23:10 UTC Created collection: Huawei 30RS Spare Parts
-2026-12-05 23:23:18 UTC Created collection: Huawei Mate 7 Spare Parts
-2026-12-05 23:23:19 UTC Created collection: Huawei Honor 7 Spare Parts
-2026-12-05 23:23:23 UTC Created collection: Samsung BGA529 Spare Parts
-2026-12-05 23:23:25 UTC Created collection: Samsung A520 Spare Parts
-2026-12-05 23:23:26 UTC Created collection: Samsung A310 Spare Parts
-2026-12-05 23:23:28 UTC Created collection: Samsung S5mini Spare Parts
-2026-12-05 23:23:30 UTC Created collection: Huawei 20Pro Spare Parts
-2026-12-05 23:23:31 UTC Created collection: Huawei Mate10 Spare Parts
-2026-12-05 23:23:38 UTC Created collection: Huawei P9 Spare Parts
-2026-12-05 23:23:40 UTC Created collection: Huawei Mate 8 Spare Parts
-2026-12-05 23:23:41 UTC Created collection: Huawei Honor 8 Spare Parts
-2026-12-05 23:23:47 UTC Created collection: Samsung J720 Spare Parts
-2026-12-05 23:23:48 UTC Created collection: Samsung A8S Spare Parts
-2026-12-05 23:24:17 UTC Created collection: Apple 13" A1370 Spare Parts
-2026-12-05 23:24:19 UTC Created collection: Apple A1465 Spare Parts
-2026-12-05 23:25:01 UTC Created collection: LG K31 Spare Parts
-2026-12-05 23:25:03 UTC Created collection: LG K31 LCD Assembly Screens & Digitisers
-2026-12-05 23:25:04 UTC Created collection: LG Aristo 5 Spare Parts
-2026-12-05 23:25:05 UTC Created collection: LG Aristo 5 LCD Assembly Screens & Digitisers
-2026-12-05 23:25:07 UTC Created collection: LG K8X Spare Parts
-2026-12-05 23:25:08 UTC Created collection: LG K8X LCD Assembly Screens & Digitisers
-2026-12-05 23:25:16 UTC Created collection: LG Wing 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:25:22 UTC Collection "Apple Pro 13" Retina Spare Parts" skipped: Create collection Apple Pro 13" Retina Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:25:23 UTC Created collection: Apple 90°) Spare Parts
-2026-12-05 23:25:51 UTC Created collection: Samsung T503/ T505 Spare Parts
-2026-12-05 23:25:52 UTC Created collection: Samsung T503/ T505 LCD Assembly Screens & Digitisers
-2026-12-05 23:26:23 UTC Created collection: Huawei P20 Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:26:24 UTC Created collection: Huawei Nova 3e Spare Parts
-2026-12-05 23:26:25 UTC Created collection: Huawei Nova 3e LCD Assembly Screens & Digitisers
-2026-12-05 23:26:31 UTC Created collection: Samsung Galaxy Tab Active Pro 10.1" Spare Parts
-2026-12-05 23:26:32 UTC Created collection: Samsung Galaxy Tab Active Pro 10.1" LCD Assembly Screens & Digitisers
-2026-12-05 23:26:34 UTC Created collection: Samsung T540 Spare Parts
-2026-12-05 23:26:35 UTC Created collection: Samsung T540 LCD Assembly Screens & Digitisers
-2026-12-05 23:26:36 UTC Created collection: Samsung T547) Spare Parts
-2026-12-05 23:26:38 UTC Created collection: Samsung T547) LCD Assembly Screens & Digitisers
-2026-12-05 23:26:40 UTC Collection "Samsung T876 Spare Parts" skipped: Create collection Samsung T876 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:26:41 UTC Created collection: Samsung T876 LCD Assembly Screens & Digitisers
-2026-12-05 23:26:57 UTC Created collection: Samsung A11 Spare Parts
-2026-12-05 23:27:04 UTC Created collection: Google Pixel 4a 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:27:27 UTC Created collection: Apple iPod Touch Nano 7 Spare Parts
-2026-12-05 23:27:50 UTC Created collection: Motorola Moto G8 LCD Assembly Screens & Digitisers
-2026-12-05 23:27:55 UTC Created collection: Samsung A30 LCD Assembly Screens & Digitisers
-2026-12-05 23:28:05 UTC Created collection: Apple 15" A1286 Spare Parts
-2026-12-05 23:28:07 UTC Created collection: Apple 17" A1297 Spare Parts
-2026-12-05 23:28:25 UTC Collection "LG G Pad 5 10.1" Spare Parts" skipped: Create collection LG G Pad 5 10.1" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:28:26 UTC Collection "LG G Pad 5 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection LG G Pad 5 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-05 23:28:28 UTC Collection "LG G Pad 5 10.1" Spare Parts" skipped: Create collection LG G Pad 5 10.1" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:29:11 UTC Created collection: LG K92 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:29:14 UTC Created collection: LG Q31 LCD Assembly Screens & Digitisers
-2026-12-05 23:29:48 UTC Created collection: Apple iPhone X to 14 Pro Max Spare Parts
-2026-12-05 23:30:19 UTC Created collection: Samsung Galaxy J7 LCD Assembly Screens & Digitisers
-2026-12-05 23:30:21 UTC Created collection: Samsung J7 Duo Spare Parts
-2026-12-05 23:30:22 UTC Created collection: Samsung J7 Duo LCD Assembly Screens & Digitisers
-2026-12-05 23:30:23 UTC Created collection: Samsung 2016) LCD Assembly Screens & Digitisers
-2026-12-05 23:30:33 UTC Created collection: Samsung Galaxy J4 Spare Parts
-2026-12-05 23:30:34 UTC Created collection: Samsung Galaxy J4 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:09 UTC Created collection: Huawei Mate 20 Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:31:14 UTC Created collection: Huawei Mate 10 Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:31:17 UTC Created collection: LG K42 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:18 UTC Created collection: LG K52 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:19 UTC Created collection: LG K62 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:24 UTC Created collection: LG K20 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:26 UTC Created collection: LG K22 Spare Parts
-2026-12-05 23:31:27 UTC Created collection: LG K22 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:28 UTC Created collection: LG K22 Plus Spare Parts
-2026-12-05 23:31:30 UTC Created collection: LG K22 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:31:47 UTC Created collection: Huawei Nova 3 LCD Assembly Screens & Digitisers
-2026-12-05 23:31:57 UTC Created collection: LG Q92 5G Spare Parts
-2026-12-05 23:31:58 UTC Created collection: LG Q92 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:31:59 UTC Created collection: LG Q920 Spare Parts
-2026-12-05 23:32:00 UTC Created collection: LG Q920 LCD Assembly Screens & Digitisers
-2026-12-05 23:32:04 UTC Created collection: LG Q52 Spare Parts
-2026-12-05 23:32:05 UTC Created collection: LG Q52 LCD Assembly Screens & Digitisers
-2026-12-05 23:32:22 UTC Created collection: Apple 13" A1706 Spare Parts
-2026-12-05 23:32:24 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:32:29 UTC Created collection: Apple 15" A1466 Spare Parts
-2026-12-05 23:32:32 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:32:33 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:32:35 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:32:38 UTC Created collection: OnePlus 7 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:32:40 UTC Created collection: OnePlus 7T Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:32:48 UTC Created collection: Apple MacBook Pro And Air 2016-2020 Spare Parts
-2026-12-05 23:32:55 UTC Created collection: Apple 15" A1425 Spare Parts
-2026-12-05 23:32:57 UTC Created collection: Apple A1502 Spare Parts
-2026-12-05 23:33:24 UTC Created collection: Samsung Galaxy Tab E 8.0" Spare Parts
-2026-12-05 23:33:25 UTC Created collection: Samsung Galaxy Tab E 8.0" LCD Assembly Screens & Digitisers
-2026-12-05 23:33:27 UTC Created collection: Samsung T377 Spare Parts
-2026-12-05 23:33:28 UTC Created collection: Samsung T377 LCD Assembly Screens & Digitisers
-2026-12-05 23:33:29 UTC Created collection: Samsung T378) Spare Parts
-2026-12-05 23:33:31 UTC Created collection: Samsung T378) LCD Assembly Screens & Digitisers
-2026-12-05 23:33:33 UTC Created collection: Samsung T585) Spare Parts
-2026-12-05 23:33:34 UTC Created collection: Samsung T585) LCD Assembly Screens & Digitisers
-2026-12-05 23:33:36 UTC Created collection: Samsung Galaxy Tab E 9.6" LCD Assembly Screens & Digitisers
-2026-12-05 23:33:38 UTC Created collection: Samsung T561 LCD Assembly Screens & Digitisers
-2026-12-05 23:33:39 UTC Created collection: Samsung T567) LCD Assembly Screens & Digitisers
-2026-12-05 23:33:46 UTC Created collection: TCL 10 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:33:53 UTC Created collection: Motorola Moto G 5G Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:33:58 UTC Created collection: LG Q60 LCD Assembly Screens & Digitisers
-2026-12-05 23:33:59 UTC Created collection: LG K50 LCD Assembly Screens & Digitisers
-2026-12-05 23:34:00 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:34:01 UTC Created collection: LG X520) LCD Assembly Screens & Digitisers
-2026-12-05 23:34:03 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:34:08 UTC Created collection: Samsung Galaxy J8 Plus Spare Parts
-2026-12-05 23:34:10 UTC Created collection: Samsung Galaxy J8 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:34:11 UTC Created collection: Samsung A6 Plus Spare Parts
-2026-12-05 23:34:12 UTC Created collection: Samsung A6 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:34:19 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:34:21 UTC Created collection: LG V50 ThinQ 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:34:40 UTC Created collection: Samsung J7 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:34:44 UTC Created collection: Samsung 2015) Spare Parts
-2026-12-05 23:34:45 UTC Created collection: Samsung 2015) LCD Assembly Screens & Digitisers
-2026-12-05 23:35:01 UTC Created collection: Samsung A20 Spare Parts
-2026-12-05 23:35:07 UTC Created collection: Sony F5121) Spare Parts
-2026-12-05 23:35:25 UTC Created collection: TCL 10 5G Spare Parts
-2026-12-05 23:35:27 UTC Created collection: TCL 10 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:35:28 UTC Created collection: TCL T790H) Spare Parts
-2026-12-05 23:35:29 UTC Created collection: TCL T790H) LCD Assembly Screens & Digitisers
-2026-12-05 23:35:31 UTC Created collection: TCL 10 5G UW LCD Assembly Screens & Digitisers
-2026-12-05 23:38:36 UTC Created collection: TCL 20 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:38:40 UTC Created collection: Motorola G9 Play LCD Assembly Screens & Digitisers
-2026-12-05 23:38:46 UTC Created collection: Huawei Nova 7i Spare Parts
-2026-12-05 23:40:18 UTC Created collection: Samsung Galaxy A5 LCD Assembly Screens & Digitisers
-2026-12-05 23:40:28 UTC Created collection: Apple Back Glass) For iPhone XS Max Spare Parts
-2026-12-05 23:40:30 UTC Created collection: Apple Back Glass) For iPhone 11 Pro Max Spare Parts
-2026-12-05 23:40:32 UTC Created collection: LG Stylo 7 5G Spare Parts
-2026-12-05 23:40:34 UTC Created collection: LG Stylo 7 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:40:37 UTC Created collection: Apple Back Glass) For iPhone 11 Pro Spare Parts
-2026-12-05 23:40:39 UTC Created collection: Apple Back Glass) For iPhone 12 Pro Max Spare Parts
-2026-12-05 23:40:43 UTC Created collection: Alcatel 1 LCD Assembly Screens & Digitisers
-2026-12-05 23:40:46 UTC Created collection: Motorola E6i Spare Parts
-2026-12-05 23:40:48 UTC Created collection: Alcatel 1S LCD Assembly Screens & Digitisers
-2026-12-05 23:40:50 UTC Created collection: Alcatel 1SE LCD Assembly Screens & Digitisers
-2026-12-05 23:40:52 UTC Created collection: Alcatel 2020) LCD Assembly Screens & Digitisers
-2026-12-05 23:40:55 UTC Created collection: Alcatel 3L LCD Assembly Screens & Digitisers
-2026-12-05 23:40:57 UTC Created collection: Alcatel 1B Spare Parts
-2026-12-05 23:40:59 UTC Created collection: Alcatel 1B LCD Assembly Screens & Digitisers
-2026-12-05 23:41:20 UTC Created collection: Samsung A9 Spare Parts
-2026-12-05 23:41:26 UTC Created collection: Apple MacBook Pro 13" A1502 LCD Assembly Screens & Digitisers
-2026-12-05 23:41:30 UTC Created collection: Apple MacBook Pro 15" A1398 LCD Assembly Screens & Digitisers
-2026-12-05 23:41:33 UTC Created collection: Huawei Honor V30 Pro Spare Parts
-2026-12-05 23:41:39 UTC Created collection: Samsung 2021) A52 5G Spare Parts
-2026-12-05 23:41:45 UTC Created collection: Huawei Nova 5i Pro Spare Parts
-2026-12-05 23:41:58 UTC Created collection: LG K41S LCD Assembly Screens & Digitisers
-2026-12-05 23:42:06 UTC Created collection: Samsung Note 4 Spare Parts
-2026-12-05 23:42:08 UTC Created collection: Samsung Note 5 Spare Parts
-2026-12-05 23:42:10 UTC Created collection: LG K51S LCD Assembly Screens & Digitisers
-2026-12-05 23:42:38 UTC Created collection: Samsung Note 7 Spare Parts
-2026-12-05 23:42:44 UTC Created collection: Samsung A02 Spare Parts
-2026-12-05 23:42:56 UTC Created collection: ZTE Blade A5 Spare Parts
-2026-12-05 23:42:57 UTC Created collection: ZTE Blade A5 LCD Assembly Screens & Digitisers
-2026-12-05 23:42:58 UTC Created collection: ZTE A7 Spare Parts
-2026-12-05 23:43:00 UTC Created collection: ZTE A7 LCD Assembly Screens & Digitisers
-2026-12-05 23:43:04 UTC Created collection: Motorola Moto G100 LCD Assembly Screens & Digitisers
-2026-12-05 23:43:05 UTC Created collection: Motorola Edge S LCD Assembly Screens & Digitisers
-2026-12-05 23:43:29 UTC Created collection: Motorola Moto E7 LCD Assembly Screens & Digitisers
-2026-12-05 23:43:56 UTC Created collection: Alcatel 3X LCD Assembly Screens & Digitisers
-2026-12-05 23:44:07 UTC Created collection: Samsung A025M Spare Parts
-2026-12-05 23:44:27 UTC Created collection: Motorola G 5G Spare Parts
-2026-12-05 23:44:31 UTC Collection "Samsung T385) Spare Parts" skipped: Create collection Samsung T385) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:44:32 UTC Created collection: Samsung Tab A 8.0" Spare Parts
-2026-12-05 23:44:36 UTC Created collection: Alcatel Idol 3 Spare Parts
-2026-12-05 23:44:37 UTC Created collection: Alcatel 6045O) Spare Parts
-2026-12-05 23:44:52 UTC Created collection: Nokia 6 Spare Parts
-2026-12-05 23:45:31 UTC Created collection: Samsung Galaxy A716V Spare Parts
-2026-12-05 23:45:32 UTC Created collection: Samsung Galaxy A716V LCD Assembly Screens & Digitisers
-2026-12-05 23:45:35 UTC Created collection: OnePlus Nord N100 LCD Assembly Screens & Digitisers
-2026-12-05 23:45:45 UTC Created collection: OnePlus Nord N10 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:45:49 UTC Created collection: Microsoft Surface Laptop 1 LCD Assembly Screens & Digitisers
-2026-12-05 23:45:51 UTC Created collection: Microsoft Laptop 2 13.5" LCD Assembly Screens & Digitisers
-2026-12-05 23:45:55 UTC Created collection: LG K8 Plus Spare Parts
-2026-12-05 23:46:23 UTC Created collection: Apple iPhone 5C Spare Parts
-2026-12-05 23:46:28 UTC Created collection: Samsung Galaxy A10E LCD Assembly Screens & Digitisers
-2026-12-05 23:46:37 UTC Created collection: Apple 12.9" 4th Gen Spare Parts
-2026-12-05 23:46:39 UTC Created collection: Apple 12.9" 4th Gen LCD Assembly Screens & Digitisers
-2026-12-05 23:46:43 UTC Created collection: Samsung A01 Core Spare Parts
-2026-12-05 23:47:08 UTC Created collection: Apple 12" MacBook Spare Parts
-2026-12-05 23:47:47 UTC Created collection: Apple 16" A1707 Spare Parts
-2026-12-05 23:47:56 UTC Created collection: Samsung Galaxy A32 5G LCD Assembly Screens & Digitisers
-2026-12-05 23:48:08 UTC Created collection: Samsung Galaxy A60 LCD Assembly Screens & Digitisers
-2026-12-05 23:48:32 UTC Created collection: Apple 12.9" Spare Parts
-2026-12-05 23:48:41 UTC Created collection: Samsung Galaxy Tab Active LTE 8.0" Spare Parts
-2026-12-05 23:48:44 UTC Created collection: Apple MacBook Air 11" A1465 LCD Assembly Screens & Digitisers
-2026-12-05 23:49:00 UTC Created collection: Sony Xperia 1 Spare Parts
-2026-12-05 23:49:01 UTC Created collection: Sony Xperia 1 LCD Assembly Screens & Digitisers
-2026-12-05 23:49:03 UTC Created collection: Sony Xperia 10 II LCD Assembly Screens & Digitisers
-2026-12-05 23:49:06 UTC Created collection: Sony Xperia 10 Spare Parts
-2026-12-05 23:49:07 UTC Created collection: Sony Xperia 10 LCD Assembly Screens & Digitisers
-2026-12-05 23:49:08 UTC Created collection: Sony I3123 Spare Parts
-2026-12-05 23:49:10 UTC Created collection: Sony I3123 LCD Assembly Screens & Digitisers
-2026-12-05 23:49:11 UTC Created collection: Sony I4113 Spare Parts
-2026-12-05 23:49:12 UTC Created collection: Sony I4113 LCD Assembly Screens & Digitisers
-2026-12-05 23:49:16 UTC Created collection: Samsung Galaxy Tab S5E 10.5" LCD Assembly Screens & Digitisers
-2026-12-05 23:49:17 UTC Collection "Samsung T725 Spare Parts" skipped: Create collection Samsung T725 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:49:18 UTC Created collection: Samsung T725 LCD Assembly Screens & Digitisers
-2026-12-05 23:49:19 UTC Created collection: Samsung T727) Spare Parts
-2026-12-05 23:49:21 UTC Created collection: Samsung T727) LCD Assembly Screens & Digitisers
-2026-12-05 23:50:04 UTC Created collection: Samsung Galaxy A8 Plus Spare Parts
-2026-12-05 23:50:05 UTC Created collection: Samsung Galaxy A8 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:50:10 UTC Created collection: LG K40s LCD Assembly Screens & Digitisers
-2026-12-05 23:50:13 UTC Created collection: Samsung Galaxy A6 LCD Assembly Screens & Digitisers
-2026-12-05 23:50:15 UTC Created collection: Samsung Galaxy J6 LCD Assembly Screens & Digitisers
-2026-12-05 23:50:16 UTC Created collection: Samsung On6 Spare Parts
-2026-12-05 23:50:18 UTC Created collection: Samsung On6 LCD Assembly Screens & Digitisers
-2026-12-05 23:50:20 UTC Created collection: Samsung Galaxy A8 LCD Assembly Screens & Digitisers
-2026-12-05 23:50:35 UTC Created collection: OnePlus Nord 5G Spare Parts
-2026-12-05 23:51:01 UTC Created collection: Motorola Moto E5 Play Go Spare Parts
-2026-12-05 23:51:08 UTC Created collection: Apple Pro 15" A1706 Spare Parts
-2026-12-05 23:51:21 UTC Created collection: Apple Late 2016 Spare Parts
-2026-12-05 23:51:22 UTC Created collection: Apple Mid 2017) Spare Parts
-2026-12-05 23:51:25 UTC Created collection: Motorola G60S Spare Parts
-2026-12-05 23:51:26 UTC Created collection: Motorola G60S LCD Assembly Screens & Digitisers
-2026-12-05 23:51:28 UTC Created collection: Motorola G10 Play Spare Parts
-2026-12-05 23:51:30 UTC Created collection: Motorola G10 Play LCD Assembly Screens & Digitisers
-2026-12-05 23:51:33 UTC Created collection: HTC U12 Life LCD Assembly Screens & Digitisers
-2026-12-05 23:51:44 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:51:53 UTC Created collection: TCL 10 SE Spare Parts
-2026-12-05 23:51:54 UTC Created collection: TCL 10 SE LCD Assembly Screens & Digitisers
-2026-12-05 23:52:03 UTC Created collection: Samsung Galaxy XCover Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:52:08 UTC Created collection: Samsung A10 Spare Parts
-2026-12-05 23:52:14 UTC Created collection: LG Xpression Plus 2 Spare Parts
-2026-12-05 23:52:21 UTC Created collection: Amazon Kindle Fire HD 7 2019 Spare Parts
-2026-12-05 23:52:22 UTC Created collection: Amazon Kindle Fire HD 7 2019 LCD Assembly Screens & Digitisers
-2026-12-05 23:52:29 UTC Created collection: Amazon Kindle Fire HD 8 2017 Spare Parts
-2026-12-05 23:52:30 UTC Created collection: Amazon Kindle Fire HD 8 2017 LCD Assembly Screens & Digitisers
-2026-12-05 23:52:38 UTC Created collection: Apple 16" A1706 Spare Parts
-2026-12-05 23:52:41 UTC Created collection: Samsung G996B) Spare Parts
-2026-12-05 23:52:43 UTC Created collection: Alcatel 2021) LCD Assembly Screens & Digitisers
-2026-12-05 23:52:56 UTC Collection "Apple 3rd Gen) Spare Parts" skipped: Create collection Apple 3rd Gen) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:53:12 UTC Created collection: Huawei Y7 LCD Assembly Screens & Digitisers
-2026-12-05 23:53:16 UTC Created collection: Samsung 2017)/ A7 Spare Parts
-2026-12-05 23:53:20 UTC Created collection: LG G Stylo 7 Spare Parts
-2026-12-05 23:54:31 UTC Collection "Samsung T976 Spare Parts" skipped: Create collection Samsung T976 Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:54:32 UTC Collection "Samsung T976 LCD Assembly Screens & Digitisers" skipped: Create collection Samsung T976 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-05 23:54:41 UTC Created collection: Coolpad Legacy Brisa 2020 Spare Parts
-2026-12-05 23:54:42 UTC Created collection: Coolpad Legacy Brisa 2020 LCD Assembly Screens & Digitisers
-2026-12-05 23:54:57 UTC Created collection: Apple MacBook Pro 15" A1286 LCD Assembly Screens & Digitisers
-2026-12-05 23:55:34 UTC Created collection: Apple MacBook Air 13" A2337 M1 Spare Parts
-2026-12-05 23:56:16 UTC Created collection: Asus ZenFone 5Q Spare Parts
-2026-12-05 23:56:17 UTC Created collection: Asus ZenFone 5Q LCD Assembly Screens & Digitisers
-2026-12-05 23:56:19 UTC Created collection: Asus 5 Lite Spare Parts
-2026-12-05 23:56:20 UTC Created collection: Asus 5 Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:56:22 UTC Created collection: Asus X017DA Spare Parts
-2026-12-05 23:56:23 UTC Created collection: Asus X017DA LCD Assembly Screens & Digitisers
-2026-12-05 23:57:03 UTC Collection "Samsung T385) Spare Parts" skipped: Create collection Samsung T385) Spare Parts failed: handle: Handle has already been taken
-2026-12-05 23:57:04 UTC Created collection: Samsung Tab 8.0" Spare Parts
-2026-12-05 23:57:38 UTC Created collection: Coolpad Legacy 2019 LCD Assembly Screens & Digitisers
-2026-12-05 23:57:46 UTC Created collection: Apple iPad Pro 12.9" Spare Parts
-2026-12-05 23:57:49 UTC Created collection: Microsoft Surface Pro 7 Plus LCD Assembly Screens & Digitisers
-2026-12-05 23:58:03 UTC Created collection: Huawei Y6 LCD Assembly Screens & Digitisers
-2026-12-05 23:58:33 UTC Created collection: OnePlus 9R LCD Assembly Screens & Digitisers
-2026-12-05 23:58:35 UTC Created collection: OnePlus Realme X7 Pro Spare Parts
-2026-12-05 23:58:36 UTC Created collection: OnePlus Realme X7 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:58:52 UTC Created collection: BlackBerry KEY2 LE LCD Assembly Screens & Digitisers
-2026-12-05 23:58:54 UTC Created collection: BlackBerry Lite Spare Parts
-2026-12-05 23:58:55 UTC Created collection: BlackBerry Lite LCD Assembly Screens & Digitisers
-2026-12-05 23:59:27 UTC Created collection: Microsoft Surface Laptop 3 13.5" LCD Assembly Screens & Digitisers
-2026-12-05 23:59:28 UTC Created collection: Microsoft 1868) LCD Assembly Screens & Digitisers
-2026-12-05 23:59:29 UTC Created collection: Microsoft Laptop 4 13.5" LCD Assembly Screens & Digitisers
-2026-12-05 23:59:32 UTC Created collection: Microsoft Surface Laptop 3 15" LCD Assembly Screens & Digitisers
-2026-12-05 23:59:33 UTC Created collection: Microsoft 1873) LCD Assembly Screens & Digitisers
-2026-12-05 23:59:34 UTC Created collection: Microsoft Laptop 4 15" Spare Parts
-2026-12-05 23:59:36 UTC Created collection: Microsoft Laptop 4 15" LCD Assembly Screens & Digitisers
-2026-12-05 23:59:39 UTC Created collection: OnePlus OPPO Find X3 Spare Parts
-2026-12-05 23:59:41 UTC Created collection: OnePlus OPPO Find X3 LCD Assembly Screens & Digitisers
-2026-12-05 23:59:42 UTC Created collection: OnePlus OPPO Find X3 Pro Spare Parts
-2026-12-05 23:59:43 UTC Created collection: OnePlus OPPO Find X3 Pro LCD Assembly Screens & Digitisers
-2026-12-05 23:59:47 UTC Created collection: Samsung F42 5G Spare Parts
-2026-12-05 23:59:53 UTC Created collection: Samsung A22 4G Spare Parts
-2026-12-06 00:00:00 UTC Created collection: Huawei 5T Spare Parts
-2026-12-06 00:00:01 UTC Created collection: Huawei 5i Pro Spare Parts
-2026-12-06 00:00:09 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
-2026-12-06 00:00:14 UTC Created collection: T-Mobile Revvl 2 Spare Parts
-2026-12-06 00:00:16 UTC Created collection: T-Mobile Revvl 2 LCD Assembly Screens & Digitisers
-2026-12-06 00:00:17 UTC Created collection: T-Mobile 2019) Spare Parts
-2026-12-06 00:00:19 UTC Created collection: T-Mobile 2019) LCD Assembly Screens & Digitisers
-2026-12-06 01:35:27 UTC Collection "Galaxy Book Pro 360 13.3" (2021)" skipped: Create collection Galaxy Book Pro 360 13.3" (2021) failed: handle: Handle has already been taken
-2026-12-06 01:35:27 UTC Collection "Samsung Galaxy Book Pro 360 13.3" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Book Pro 360 13.3" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 01:35:28 UTC Collection "Samsung Galaxy Book Pro 360 13.3" Spare Parts" skipped: Create collection Samsung Galaxy Book Pro 360 13.3" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:35:37 UTC Collection "Samsung Galaxy Tab 2 7.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab 2 7.0" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:45:19 UTC Collection "Apple MacBookPro 13" A2251 Spare Parts" skipped: Create collection Apple MacBookPro 13" A2251 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:45:20 UTC Collection "Apple MacBookPro 13" A2251 Spare Parts" skipped: Create collection Apple MacBookPro 13" A2251 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:46:08 UTC Collection "Apple iMac 24" A2438 LCD Assembly Screens & Digitisers" skipped: Create collection Apple iMac 24" A2438 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 01:46:08 UTC Collection "Apple iMac 24" A2438 Spare Parts" skipped: Create collection Apple iMac 24" A2438 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:46:09 UTC Collection "Apple Spare Parts iMac iMac 24" A2438 (2021) M1" skipped: Create collection Apple Spare Parts iMac iMac 24" A2438 (2021) M1 failed: handle: Handle has already been taken
-2026-12-06 01:48:40 UTC Collection "Samsung Tab Active 2 8.0" Spare Parts" skipped: Create collection Samsung Tab Active 2 8.0" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:49:55 UTC Collection "Apple MacBook Air 15" Spare Parts" skipped: Create collection Apple MacBook Air 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:49:56 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 01:53:59 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 01:53:59 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:54:01 UTC Collection "Tab S9 Plus 12.4" (2023)" skipped: Create collection Tab S9 Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 01:54:04 UTC Collection "Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 01:54:05 UTC Collection "Samsung Galaxy Tab S9 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 11.0" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:54:06 UTC Collection "Tab S9 11" (2023)" skipped: Create collection Tab S9 11" (2023) failed: handle: Handle has already been taken
-2026-12-06 01:56:22 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 01:56:23 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:56:23 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 01:56:44 UTC Collection "Apple 6.5" iPhone 11 Pro Max Spare Parts" skipped: Create collection Apple 6.5" iPhone 11 Pro Max Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:56:45 UTC Collection "Apple 5.8" iPhone 11 Pro Spare Parts" skipped: Create collection Apple 5.8" iPhone 11 Pro Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:56:47 UTC Collection "Apple 6.1" iPhone 12 Spare Parts" skipped: Create collection Apple 6.1" iPhone 12 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:56:49 UTC Collection "Apple 6.5" iPhone 11 Pro Max Spare Parts" skipped: Create collection Apple 6.5" iPhone 11 Pro Max Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:59:12 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 01:59:13 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 01:59:13 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:01:18 UTC Collection "Microsoft 2 13.5" Spare Parts" skipped: Create collection Microsoft 2 13.5" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:03:42 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:03:42 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:03:43 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:03:50 UTC Created collection: Apple Board Components
-2026-12-06 02:03:51 UTC Created collection: Apple iPhone Board Components
-2026-12-06 02:03:52 UTC Created collection: Apple IPhone SE Board Components
-2026-12-06 02:03:55 UTC Created collection: Apple MacBook Board Components
-2026-12-06 02:03:56 UTC Created collection: Apple MacBook Pro Board Components
-2026-12-06 02:04:04 UTC Created collection: Apple MacBook Air Board Components
-2026-12-06 02:04:16 UTC Collection "Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:04:17 UTC Collection "Samsung Galaxy Tab S9 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 11.0" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:04:17 UTC Collection "Tab S9 11" (2023)" skipped: Create collection Tab S9 11" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:04:18 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:04:19 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:04:19 UTC Collection "Tab S9 Plus 12.4" (2023)" skipped: Create collection Tab S9 Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:04:20 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:04:21 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:04:22 UTC Collection "Tab S9 Ultra 14.6" (2023)" skipped: Create collection Tab S9 Ultra 14.6" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:05:11 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:05:11 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:12 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:13 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:05:13 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:14 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:15 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:05:16 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:16 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:39 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:40 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:41 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:41 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:43 UTC Collection "Apple MacBook Air 15" Spare Parts" skipped: Create collection Apple MacBook Air 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:43 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:45 UTC Collection "Apple MacBook Air 15" Spare Parts" skipped: Create collection Apple MacBook Air 15" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:45 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:05:46 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:05:47 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
-2026-12-06 02:07:33 UTC Collection "Apple iMac 24" A2438 LCD Assembly Screens & Digitisers" skipped: Create collection Apple iMac 24" A2438 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:07:34 UTC Collection "Apple iMac 24" A2438 Spare Parts" skipped: Create collection Apple iMac 24" A2438 Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:07:34 UTC Collection "Apple Spare Parts iMac iMac 24" A2438 (2021) M1" skipped: Create collection Apple Spare Parts iMac iMac 24" A2438 (2021) M1 failed: handle: Handle has already been taken
-2026-12-06 02:11:52 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:11:53 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:11:54 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:11:55 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:11:56 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:11:57 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:11:57 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:11:58 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:12:16 UTC Collection "Apple iPad Pro 11" 5th Gen Spare Parts" skipped: Create collection Apple iPad Pro 11" 5th Gen Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:16 UTC Collection "Apple Spare Parts iPad iPad Pro iPad Pro 11" 5th Gen (2024)" skipped: Create collection Apple Spare Parts iPad iPad Pro iPad Pro 11" 5th Gen (2024) failed: handle: Handle has already been taken
-2026-12-06 02:12:19 UTC Collection "Samsung Galaxy Tab S9 FE Plus 12.4" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 FE Plus 12.4" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:12:19 UTC Collection "Samsung Galaxy Tab S9 FE Plus 12.4" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE Plus 12.4" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:21 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:12:34 UTC Collection "Apple Pro 13" Retina Spare Parts" skipped: Create collection Apple Pro 13" Retina Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:35 UTC Collection "Apple iPad 12.9" 5th Gen Spare Parts" skipped: Create collection Apple iPad 12.9" 5th Gen Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:36 UTC Collection "Apple iPad 12.9" 6th Gen Spare Parts" skipped: Create collection Apple iPad 12.9" 6th Gen Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:42 UTC Collection "Samsung Galaxy Tab A9 8.7" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A9 8.7" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:12:42 UTC Collection "Samsung Galaxy Tab A9 8.7" Spare Parts" skipped: Create collection Samsung Galaxy Tab A9 8.7" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:43 UTC Collection "Tab A9 8.7" (2023)" skipped: Create collection Tab A9 8.7" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:12:44 UTC Collection "Samsung Galaxy Tab A9 Plus 11.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A9 Plus 11.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
-2026-12-06 02:12:44 UTC Collection "Samsung Galaxy Tab A9 Plus 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab A9 Plus 11.0" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:12:46 UTC Collection "Tab A9 Plus 11.0" (2023)" skipped: Create collection Tab A9 Plus 11.0" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:12:51 UTC Collection "Casper by Model iPad iPad Pro 12.9" (7th Gen)" skipped: Create collection Casper by Model iPad iPad Pro 12.9" (7th Gen) failed: handle: Handle has already been taken
-2026-12-06 02:16:13 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:16:14 UTC Collection "Tab S9 Ultra 14.6" (2023)" skipped: Create collection Tab S9 Ultra 14.6" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:16:15 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:16:16 UTC Collection "Tab S9 Ultra 14.6" (2023)" skipped: Create collection Tab S9 Ultra 14.6" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:16:17 UTC Collection "Samsung Galaxy Tab S9 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 11.0" Spare Parts failed: handle: Handle has already been taken
-2026-12-06 02:16:17 UTC Collection "Tab S9 11" (2023)" skipped: Create collection Tab S9 11" (2023) failed: handle: Handle has already been taken
-2026-12-06 02:21:38 UTC Created collection: Apple Macbook 14" A2442 Pro Spare Parts
-2026-12-06 02:23:11 UTC Created collection: Apple iPhone 7 Plus Board Components
-2026-12-06 02:53:36 UTC Created collection: Apple iPhone 11 Pro Max Board Components
+2026-12-06 03:31:02 UTC Collection "Apple iPad Pro 10.5"/ Pro 12.9" 1st Gen Spare Parts" skipped: Create collection Apple iPad Pro 10.5"/ Pro 12.9" 1st Gen Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:32:17 UTC Collection "Samsung Galaxy Tab A 10.5" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A 10.5" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:32:27 UTC Collection "Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:32:28 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:33:05 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:33:28 UTC Collection "Apple MacBook 13" A1342 Spare Parts" skipped: Create collection Apple MacBook 13" A1342 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:33:31 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:33:33 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:33:45 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:33:46 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:33:48 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:33:49 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:34:18 UTC Collection "Microsoft Surface Book 1 13.5" Spare Parts" skipped: Create collection Microsoft Surface Book 1 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:34:29 UTC Collection "Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:32 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:33 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:34:34 UTC Collection "Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:38 UTC Collection "Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13 A1989 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:38 UTC Collection "Apple MacBook Pro 13 A1989 Spare Parts" skipped: Create collection Apple MacBook Pro 13 A1989 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:34:39 UTC Collection "Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:45 UTC Collection "Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1990 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:47 UTC Collection "Apple MacBook Pro 15" A1707 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1707 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:34:55 UTC Collection "Lenovo IdeaPad 330 15.6" Spare Parts" skipped: Create collection Lenovo IdeaPad 330 15.6" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:34:56 UTC Collection "Lenovo IdeaPad 330 15.6" Spare Parts" skipped: Create collection Lenovo IdeaPad 330 15.6" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:35:55 UTC Collection "Apple Air 5/4 /Pro 12.9" 5th/6th Gen Spare Parts" skipped: Create collection Apple Air 5/4 /Pro 12.9" 5th/6th Gen Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:14 UTC Collection "Microsoft Book 2 13.5" Spare Parts" skipped: Create collection Microsoft Book 2 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:14 UTC Collection "Microsoft Surface Book 1 13.5" Spare Parts" skipped: Create collection Microsoft Surface Book 1 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:16 UTC Collection "Microsoft Book 2 13.5" Spare Parts" skipped: Create collection Microsoft Book 2 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:17 UTC Collection "Microsoft Surface Book 1 13.5" Spare Parts" skipped: Create collection Microsoft Surface Book 1 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:18 UTC Collection "Microsoft Surface Book 1 13.5" Spare Parts" skipped: Create collection Microsoft Surface Book 1 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:19 UTC Collection "Microsoft Surface Book 2 15" Spare Parts" skipped: Create collection Microsoft Surface Book 2 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:20 UTC Collection "Microsoft Surface Book 3 15" Spare Parts" skipped: Create collection Microsoft Surface Book 3 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:23 UTC Collection "Microsoft Surface Book 2 15" Spare Parts" skipped: Create collection Microsoft Surface Book 2 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:37 UTC Collection "Apple 17" A1286 Spare Parts" skipped: Create collection Apple 17" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:38 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:39 UTC Collection "Apple 15" A1370 Spare Parts" skipped: Create collection Apple 15" A1370 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:43 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:44 UTC Collection "Apple 17" A1278 Spare Parts" skipped: Create collection Apple 17" A1278 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:50 UTC Collection "Apple 13" AA1465 Spare Parts" skipped: Create collection Apple 13" AA1465 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:51 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:57 UTC Collection "Apple 15" A1534 Spare Parts" skipped: Create collection Apple 15" A1534 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:58 UTC Collection "Apple MacBook 12" Spare Parts" skipped: Create collection Apple MacBook 12" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:37:59 UTC Collection "Apple 15" A1370 Spare Parts" skipped: Create collection Apple 15" A1370 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:01 UTC Collection "Apple 15" A1370 Spare Parts" skipped: Create collection Apple 15" A1370 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:10 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:14 UTC Collection "Apple MacBook 12" Spare Parts" skipped: Create collection Apple MacBook 12" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:15 UTC Collection "Apple Pro 13" A1534 Spare Parts" skipped: Create collection Apple Pro 13" A1534 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:26 UTC Collection "Apple 15" A1502 Spare Parts" skipped: Create collection Apple 15" A1502 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:32 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:33 UTC Collection "Apple MacBook 11" Spare Parts" skipped: Create collection Apple MacBook 11" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:34 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:35 UTC Collection "Apple Pro 13" A1465 Spare Parts" skipped: Create collection Apple Pro 13" A1465 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:39 UTC Collection "Apple 15" A1370 Spare Parts" skipped: Create collection Apple 15" A1370 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:45 UTC Collection "Apple 15" A1342 Spare Parts" skipped: Create collection Apple 15" A1342 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:45 UTC Collection "Apple MacBook 13" Spare Parts" skipped: Create collection Apple MacBook 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:47 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:48 UTC Collection "Apple 15" A1502 Spare Parts" skipped: Create collection Apple 15" A1502 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:52 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:52 UTC Collection "Apple MacBook Pro Retina 13" Spare Parts" skipped: Create collection Apple MacBook Pro Retina 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:59 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:38:59 UTC Collection "Apple 17" A1278 Spare Parts" skipped: Create collection Apple 17" A1278 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:39:01 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:39:01 UTC Collection "Apple 17" Spare Parts" skipped: Create collection Apple 17" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:39:02 UTC Collection "Apple MacBook Unibody 13" Spare Parts" skipped: Create collection Apple MacBook Unibody 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:39:06 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:39:35 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:40:15 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:40:53 UTC Collection "Huawei MediaPad T3 10" 2017 LCD Assembly Screens & Digitisers" skipped: Create collection Huawei MediaPad T3 10" 2017 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:40:53 UTC Collection "Huawei MediaPad T3 10" 2017 Spare Parts" skipped: Create collection Huawei MediaPad T3 10" 2017 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:28 UTC Collection "Apple 13" A1465 Spare Parts" skipped: Create collection Apple 13" A1465 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:29 UTC Collection "Apple 13" A1465 Spare Parts" skipped: Create collection Apple 13" A1465 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:35 UTC Collection "Apple 17" A1286 Spare Parts" skipped: Create collection Apple 17" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:36 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:37 UTC Collection "Apple 17" A1286 Spare Parts" skipped: Create collection Apple 17" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:38 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:45 UTC Collection "Apple 13" A1465 Spare Parts" skipped: Create collection Apple 13" A1465 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:41:46 UTC Collection "Apple 15" A1278 Spare Parts" skipped: Create collection Apple 15" A1278 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:42:00 UTC Collection "Apple MacBook Unibody 13" Spare Parts" skipped: Create collection Apple MacBook Unibody 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:42:06 UTC Collection "Samsung Galaxy Tab A 9.7" Spare Parts" skipped: Create collection Samsung Galaxy Tab A 9.7" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:42:11 UTC Collection "Apple 15" A1278 Spare Parts" skipped: Create collection Apple 15" A1278 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:42:19 UTC Collection "Apple MacBook 13" A1342 Spare Parts" skipped: Create collection Apple MacBook 13" A1342 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:42:27 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:42:28 UTC Collection "Apple 17" A1286 Spare Parts" skipped: Create collection Apple 17" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:43:13 UTC Collection "Microsoft Surface Pro X 13" LCD Assembly Screens & Digitisers" skipped: Create collection Microsoft Surface Pro X 13" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:00 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:44:00 UTC Collection "Apple Pro 16" A1990 Spare Parts" skipped: Create collection Apple Pro 16" A1990 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:44:02 UTC Collection "Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:03 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:44:12 UTC Collection "Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:13 UTC Collection "Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:14 UTC Collection "Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:16 UTC Collection "Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 16" A2141 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:18 UTC Collection "Huawei MediaPad T3 10" 2017 LCD Assembly Screens & Digitisers" skipped: Create collection Huawei MediaPad T3 10" 2017 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:19 UTC Collection "Huawei MediaPad T3 10" 2017 Spare Parts" skipped: Create collection Huawei MediaPad T3 10" 2017 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:44:57 UTC Collection "Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:44:59 UTC Collection "Apple MacBook 13" Spare Parts" skipped: Create collection Apple MacBook 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:45:40 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:46:00 UTC Collection "Apple 13" A1370 A1369 Spare Parts" skipped: Create collection Apple 13" A1370 A1369 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:46:30 UTC Collection "Apple MacBook Pro 13" A2338 M1// A2289 Spare Parts" skipped: Create collection Apple MacBook Pro 13" A2338 M1// A2289 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:47:19 UTC Collection "Apple 13" A1370 Spare Parts" skipped: Create collection Apple 13" A1370 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:47:23 UTC Collection "Apple MacBook 13" A1342 Spare Parts" skipped: Create collection Apple MacBook 13" A1342 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:48:09 UTC Collection "Apple Pro 13" Retina Spare Parts" skipped: Create collection Apple Pro 13" Retina Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:48:56 UTC Collection "Samsung Galaxy Tab Active Pro 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab Active Pro 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:48:57 UTC Collection "Samsung Galaxy Tab Active Pro 10.1" Spare Parts" skipped: Create collection Samsung Galaxy Tab Active Pro 10.1" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:49:01 UTC Collection "Samsung T876 Spare Parts" skipped: Create collection Samsung T876 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:49:34 UTC Collection "Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:49:35 UTC Collection "Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Huawei MediaPad T5 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:50:02 UTC Collection "Apple 15" A1286 Spare Parts" skipped: Create collection Apple 15" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:50:02 UTC Collection "Apple 17" A1297 Spare Parts" skipped: Create collection Apple 17" A1297 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:50:18 UTC Collection "LG G Pad 5 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection LG G Pad 5 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:50:18 UTC Collection "LG G Pad 5 10.1" Spare Parts" skipped: Create collection LG G Pad 5 10.1" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:50:20 UTC Collection "LG G Pad 5 10.1" Spare Parts" skipped: Create collection LG G Pad 5 10.1" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:51:50 UTC Collection "Samsung Galaxy Tab Active Pro 10.1" Spare Parts" skipped: Create collection Samsung Galaxy Tab Active Pro 10.1" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:51:52 UTC Collection "Samsung Galaxy Tab Active Pro 10.1" Spare Parts" skipped: Create collection Samsung Galaxy Tab Active Pro 10.1" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:52:21 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:52:22 UTC Collection "Apple Pro 16" A1990 Spare Parts" skipped: Create collection Apple Pro 16" A1990 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:52:23 UTC Collection "Apple 15" A1502 Spare Parts" skipped: Create collection Apple 15" A1502 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:05 UTC Collection "Apple MacBook 13" A1342 Spare Parts" skipped: Create collection Apple MacBook 13" A1342 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:23 UTC Collection "Apple 13" A1706 Spare Parts" skipped: Create collection Apple 13" A1706 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:24 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:25 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:29 UTC Collection "Apple 15" A1466 Spare Parts" skipped: Create collection Apple 15" A1466 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:30 UTC Collection "Apple 15" A1466 Spare Parts" skipped: Create collection Apple 15" A1466 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:31 UTC Collection "Apple 13" Spare Parts" skipped: Create collection Apple 13" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:32 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:33 UTC Collection "Apple 17" A1286 Spare Parts" skipped: Create collection Apple 17" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:34 UTC Collection "Apple 15" Spare Parts" skipped: Create collection Apple 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:35 UTC Collection "Apple 17" A1286 Spare Parts" skipped: Create collection Apple 17" A1286 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:46 UTC Collection "Apple 13" A1706 Spare Parts" skipped: Create collection Apple 13" A1706 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:47 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:49 UTC Collection "Apple 15" A1425 Spare Parts" skipped: Create collection Apple 15" A1425 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:51 UTC Collection "Apple 15" A1466 Spare Parts" skipped: Create collection Apple 15" A1466 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:53:52 UTC Collection "Apple 15" A1466 Spare Parts" skipped: Create collection Apple 15" A1466 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:54:13 UTC Collection "Samsung Galaxy Tab E 8.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab E 8.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:54:13 UTC Collection "Samsung Galaxy Tab E 8.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab E 8.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:54:17 UTC Collection "Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A 10.1" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:54:19 UTC Collection "Samsung Galaxy Tab E 9.6" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab E 9.6" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:54:21 UTC Collection "Samsung Galaxy Tab E 9.6" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab E 9.6" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:54:23 UTC Collection "Samsung Galaxy Tab E 8.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab E 8.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:54:23 UTC Collection "Samsung Galaxy Tab E 8.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab E 8.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:54:36 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:54:38 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:54:50 UTC Collection "LG X520) Spare Parts" skipped: Create collection LG X520) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:55:52 UTC Collection "Apple 15" A1278 Spare Parts" skipped: Create collection Apple 15" A1278 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:58:00 UTC Collection "Apple MacBook 13" A1342 Spare Parts" skipped: Create collection Apple MacBook 13" A1342 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 03:58:03 UTC Collection "Apple MacBook Pro 13" A1502 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 13" A1502 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 03:58:05 UTC Collection "Apple MacBook Pro 15" A1398 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1398 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:00:29 UTC Collection "Samsung T385) Spare Parts" skipped: Create collection Samsung T385) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:00:30 UTC Collection "Samsung Tab A 8.0" Spare Parts" skipped: Create collection Samsung Tab A 8.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:01:36 UTC Collection "Microsoft Laptop 2 13.5" LCD Assembly Screens & Digitisers" skipped: Create collection Microsoft Laptop 2 13.5" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:02:16 UTC Collection "Apple 12.9" 4th Gen LCD Assembly Screens & Digitisers" skipped: Create collection Apple 12.9" 4th Gen LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:02:17 UTC Collection "Apple 12.9" 4th Gen Spare Parts" skipped: Create collection Apple 12.9" 4th Gen Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:02:40 UTC Collection "Apple 12" MacBook Spare Parts" skipped: Create collection Apple 12" MacBook Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:03:10 UTC Collection "Apple 16" A1707 Spare Parts" skipped: Create collection Apple 16" A1707 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:03:10 UTC Collection "Apple MacBook Pro 15" Spare Parts" skipped: Create collection Apple MacBook Pro 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:03:41 UTC Collection "Apple 12.9" Spare Parts" skipped: Create collection Apple 12.9" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:03:48 UTC Collection "Samsung Galaxy Tab Active LTE 8.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab Active LTE 8.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:03:49 UTC Collection "Apple MacBook Air 11" A1465 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 11" A1465 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:04:10 UTC Collection "Samsung Galaxy Tab S5E 10.5" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S5E 10.5" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:04:11 UTC Collection "Samsung T725 Spare Parts" skipped: Create collection Samsung T725 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:05:43 UTC Collection "Apple Pro 15" A1706 Spare Parts" skipped: Create collection Apple Pro 15" A1706 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:05:45 UTC Collection "Samsung Galaxy Tab Active Pro 10.1" Spare Parts" skipped: Create collection Samsung Galaxy Tab Active Pro 10.1" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:06:10 UTC Collection "Samsung T515 Spare Parts" skipped: Create collection Samsung T515 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:06:53 UTC Collection "Apple 16" A1706 Spare Parts" skipped: Create collection Apple 16" A1706 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:06:59 UTC Collection "Apple 16" A1706 Spare Parts" skipped: Create collection Apple 16" A1706 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:07:08 UTC Collection "Apple 3rd Gen) Spare Parts" skipped: Create collection Apple 3rd Gen) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:08:24 UTC Collection "Samsung Galaxy Tab A 10.5" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A 10.5" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:08:32 UTC Collection "Samsung T976 LCD Assembly Screens & Digitisers" skipped: Create collection Samsung T976 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:08:32 UTC Collection "Samsung T976 Spare Parts" skipped: Create collection Samsung T976 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:08:51 UTC Collection "Apple MacBook Pro 15" A1286 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1286 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:09:03 UTC Collection "Apple MacBook Pro 15" A1286 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Pro 15" A1286 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:09:22 UTC Collection "Apple MacBook Air 13" A2337 M1 Spare Parts" skipped: Create collection Apple MacBook Air 13" A2337 M1 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:10:32 UTC Collection "Samsung T385) Spare Parts" skipped: Create collection Samsung T385) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:10:32 UTC Collection "Samsung Tab 8.0" Spare Parts" skipped: Create collection Samsung Tab 8.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:10:58 UTC Collection "Apple Pro 15" A1706 Spare Parts" skipped: Create collection Apple Pro 15" A1706 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:11:08 UTC Collection "Apple iPad Pro 12.9" Spare Parts" skipped: Create collection Apple iPad Pro 12.9" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:12:33 UTC Collection "Microsoft Laptop 4 13.5" LCD Assembly Screens & Digitisers" skipped: Create collection Microsoft Laptop 4 13.5" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:12:34 UTC Collection "Microsoft Surface Laptop 3 13.5" LCD Assembly Screens & Digitisers" skipped: Create collection Microsoft Surface Laptop 3 13.5" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:12:36 UTC Collection "Microsoft Laptop 4 15" LCD Assembly Screens & Digitisers" skipped: Create collection Microsoft Laptop 4 15" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:12:36 UTC Collection "Microsoft Laptop 4 15" Spare Parts" skipped: Create collection Microsoft Laptop 4 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:12:37 UTC Collection "Microsoft Surface Laptop 3 15" LCD Assembly Screens & Digitisers" skipped: Create collection Microsoft Surface Laptop 3 15" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:13:01 UTC Collection "Apple 2nd Gen) Spare Parts" skipped: Create collection Apple 2nd Gen) Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:49:49 UTC Collection "Galaxy Book Pro 360 13.3" (2021)" skipped: Create collection Galaxy Book Pro 360 13.3" (2021) failed: handle: Handle has already been taken
+2026-12-06 04:49:50 UTC Collection "Samsung Galaxy Book Pro 360 13.3" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Book Pro 360 13.3" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:49:50 UTC Collection "Samsung Galaxy Book Pro 360 13.3" Spare Parts" skipped: Create collection Samsung Galaxy Book Pro 360 13.3" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:49:54 UTC Collection "Samsung Galaxy Tab 2 7.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab 2 7.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:53:40 UTC Collection "Apple MacBookPro 13" A2251 Spare Parts" skipped: Create collection Apple MacBookPro 13" A2251 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:53:41 UTC Collection "Apple MacBookPro 13" A2251 Spare Parts" skipped: Create collection Apple MacBookPro 13" A2251 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:54:01 UTC Collection "Apple iMac 24" A2438 LCD Assembly Screens & Digitisers" skipped: Create collection Apple iMac 24" A2438 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:54:02 UTC Collection "Apple iMac 24" A2438 Spare Parts" skipped: Create collection Apple iMac 24" A2438 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:54:02 UTC Collection "Apple Spare Parts iMac iMac 24" A2438 (2021) M1" skipped: Create collection Apple Spare Parts iMac iMac 24" A2438 (2021) M1 failed: handle: Handle has already been taken
+2026-12-06 04:55:01 UTC Collection "Samsung Tab Active 2 8.0" Spare Parts" skipped: Create collection Samsung Tab Active 2 8.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:55:32 UTC Collection "Apple MacBook Air 15" Spare Parts" skipped: Create collection Apple MacBook Air 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:55:33 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 04:57:07 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:57:08 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:57:09 UTC Collection "Tab S9 Plus 12.4" (2023)" skipped: Create collection Tab S9 Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 04:57:11 UTC Collection "Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:57:11 UTC Collection "Samsung Galaxy Tab S9 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 11.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:57:12 UTC Collection "Tab S9 11" (2023)" skipped: Create collection Tab S9 11" (2023) failed: handle: Handle has already been taken
+2026-12-06 04:58:07 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:58:08 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:58:08 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 04:58:17 UTC Collection "Apple 6.5" iPhone 11 Pro Max Spare Parts" skipped: Create collection Apple 6.5" iPhone 11 Pro Max Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:58:17 UTC Collection "Apple 5.8" iPhone 11 Pro Spare Parts" skipped: Create collection Apple 5.8" iPhone 11 Pro Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:58:19 UTC Collection "Apple 6.1" iPhone 12 Spare Parts" skipped: Create collection Apple 6.1" iPhone 12 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:58:20 UTC Collection "Apple 6.5" iPhone 11 Pro Max Spare Parts" skipped: Create collection Apple 6.5" iPhone 11 Pro Max Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:59:15 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 04:59:16 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 04:59:16 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:00:05 UTC Collection "Microsoft 2 13.5" Spare Parts" skipped: Create collection Microsoft 2 13.5" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:06 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:06 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:07 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:01:19 UTC Collection "Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 11.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:20 UTC Collection "Samsung Galaxy Tab S9 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 11.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:21 UTC Collection "Tab S9 11" (2023)" skipped: Create collection Tab S9 11" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:01:21 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:22 UTC Collection "Samsung Galaxy Tab S9 Plus 12.4" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Plus 12.4" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:23 UTC Collection "Tab S9 Plus 12.4" (2023)" skipped: Create collection Tab S9 Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:01:23 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:24 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:25 UTC Collection "Tab S9 Ultra 14.6" (2023)" skipped: Create collection Tab S9 Ultra 14.6" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:01:46 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:46 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:47 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:01:48 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:48 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:49 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:01:50 UTC Collection "Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers" skipped: Create collection Apple MacBook Air 15" A2941 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:01:50 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:01:51 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:02:00 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:02:00 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:02:01 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:02:02 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:02:03 UTC Collection "Apple MacBook Air 15" Spare Parts" skipped: Create collection Apple MacBook Air 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:02:03 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:02:04 UTC Collection "Apple MacBook Air 15" Spare Parts" skipped: Create collection Apple MacBook Air 15" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:02:05 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:02:07 UTC Collection "Apple MacBook Air 15" A2941 Spare Parts" skipped: Create collection Apple MacBook Air 15" A2941 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:02:07 UTC Collection "Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2" skipped: Create collection Apple Spare Parts MacBook Air MacBook Air 15" A2941 (2023) M2 failed: handle: Handle has already been taken
+2026-12-06 05:02:48 UTC Collection "Apple iMac 24" A2438 LCD Assembly Screens & Digitisers" skipped: Create collection Apple iMac 24" A2438 LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:02:49 UTC Collection "Apple iMac 24" A2438 Spare Parts" skipped: Create collection Apple iMac 24" A2438 Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:02:49 UTC Collection "Apple Spare Parts iMac iMac 24" A2438 (2021) M1" skipped: Create collection Apple Spare Parts iMac iMac 24" A2438 (2021) M1 failed: handle: Handle has already been taken
+2026-12-06 05:04:33 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:34 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:04:35 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:36 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:04:36 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:37 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:04:37 UTC Collection "Samsung Galaxy Tab S9 FE 10.9" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE 10.9" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:38 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:04:45 UTC Collection "Apple iPad Pro 11" 5th Gen Spare Parts" skipped: Create collection Apple iPad Pro 11" 5th Gen Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:46 UTC Collection "Apple Spare Parts iPad iPad Pro iPad Pro 11" 5th Gen (2024)" skipped: Create collection Apple Spare Parts iPad iPad Pro iPad Pro 11" 5th Gen (2024) failed: handle: Handle has already been taken
+2026-12-06 05:04:47 UTC Collection "Samsung Galaxy Tab S9 FE Plus 12.4" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab S9 FE Plus 12.4" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:04:48 UTC Collection "Samsung Galaxy Tab S9 FE Plus 12.4" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 FE Plus 12.4" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:49 UTC Collection "Tab S9 FE Plus 12.4" (2023)" skipped: Create collection Tab S9 FE Plus 12.4" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:04:55 UTC Collection "Apple Pro 13" Retina Spare Parts" skipped: Create collection Apple Pro 13" Retina Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:56 UTC Collection "Apple iPad 12.9" 5th Gen Spare Parts" skipped: Create collection Apple iPad 12.9" 5th Gen Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:56 UTC Collection "Apple iPad 12.9" 6th Gen Spare Parts" skipped: Create collection Apple iPad 12.9" 6th Gen Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:04:58 UTC Collection "Samsung Galaxy Tab A9 8.7" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A9 8.7" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:04:59 UTC Collection "Samsung Galaxy Tab A9 8.7" Spare Parts" skipped: Create collection Samsung Galaxy Tab A9 8.7" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:05:00 UTC Collection "Tab A9 8.7" (2023)" skipped: Create collection Tab A9 8.7" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:05:00 UTC Collection "Samsung Galaxy Tab A9 Plus 11.0" LCD Assembly Screens & Digitisers" skipped: Create collection Samsung Galaxy Tab A9 Plus 11.0" LCD Assembly Screens & Digitisers failed: handle: Handle has already been taken
+2026-12-06 05:05:01 UTC Collection "Samsung Galaxy Tab A9 Plus 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab A9 Plus 11.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:05:03 UTC Collection "Tab A9 Plus 11.0" (2023)" skipped: Create collection Tab A9 Plus 11.0" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:05:05 UTC Collection "Casper by Model iPad iPad Pro 12.9" (7th Gen)" skipped: Create collection Casper by Model iPad iPad Pro 12.9" (7th Gen) failed: handle: Handle has already been taken
+2026-12-06 05:06:28 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:06:28 UTC Collection "Tab S9 Ultra 14.6" (2023)" skipped: Create collection Tab S9 Ultra 14.6" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:06:29 UTC Collection "Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 Ultra 14.6" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:06:30 UTC Collection "Tab S9 Ultra 14.6" (2023)" skipped: Create collection Tab S9 Ultra 14.6" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:06:30 UTC Collection "Samsung Galaxy Tab S9 11.0" Spare Parts" skipped: Create collection Samsung Galaxy Tab S9 11.0" Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:06:31 UTC Collection "Tab S9 11" (2023)" skipped: Create collection Tab S9 11" (2023) failed: handle: Handle has already been taken
+2026-12-06 05:08:45 UTC Collection "Apple Macbook 14" A2442 Pro Spare Parts" skipped: Create collection Apple Macbook 14" A2442 Pro Spare Parts failed: handle: Handle has already been taken
+2026-12-06 05:43:05 UTC Collections checked: 126 empty ones hidden, 0 shown again.
+2026-12-06 05:43:05 UTC Finished: 23555 created, 4353 updated, 4038 unchanged/skipped, 15376 errors, 0 no longer listed (stock 0), 7740 tidied, 32 published.

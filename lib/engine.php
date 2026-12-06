@@ -468,6 +468,20 @@ final class C4P_Engine {
 			unset( $input['ruleSet'] );
 			$d = $this->sh->gql( $mut, array( 'input' => $input ) );
 		}
+		if ( ! empty( $d['collectionCreate']['userErrors'] ) && preg_match( '/handle.*taken|already been taken/i', json_encode( $d['collectionCreate']['userErrors'] ) ) ) {
+			// A collection with this web address already exists: reuse it when it is the same name (e.g. sizes with an inch mark "),
+			// otherwise create it with a slightly different web address.
+			$ex   = $this->sh->gql( 'query($h: String!) { collectionByHandle(handle: $h) { id title handle ruleSet { rules { column } } } }', array( 'h' => $handle ) );
+			$c    = isset( $ex['collectionByHandle'] ) ? $ex['collectionByHandle'] : null;
+			$norm = function ( $t ) { return preg_replace( '/[^a-z0-9]+/', '', strtolower( C4P_Rules::decode( $t ) ) ); };
+			if ( $c && $norm( $c['title'] ) === $norm( $title ) ) {
+				$info = array( 'id' => $c['id'], 'handle' => $c['handle'], 'manual' => empty( $c['ruleSet'] ) );
+				$this->state['collections'][ $key ] = $info;
+				return $info;
+			}
+			$input['handle'] = substr( $handle, 0, 240 ) . '-' . substr( md5( $title ), 0, 4 );
+			$d               = $this->sh->gql( $mut, array( 'input' => $input ) );
+		}
 		C4P_Shopify::check( $d['collectionCreate'], 'Create collection ' . $title );
 		$c = $d['collectionCreate']['collection'];
 		$this->publish_online( $c['id'] );

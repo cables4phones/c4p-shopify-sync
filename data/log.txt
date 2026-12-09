@@ -8754,3 +8754,6 @@
 2026-12-09 14:45:36 UTC Started tidying the shop: clean collection names, model links and the menu.
 2026-12-09 14:56:59 UTC Collections tidied: 142 renamed, 1924 given model/range links.
 2026-12-09 14:57:00 UTC Menu not updated: the Shopify app needs the "online store navigation" permission (read/write_online_store_navigation). Shopify: [{"message":"Access denied for menus field.","locations":[{"line":1,"column":3}],"extensions":{"code":"ACCESS_D
+2026-12-09 22:03:45 UTC Started tidying the shop: clean collection names, model links and the menu.
+2026-12-09 22:15:45 UTC Collections tidied: 92 renamed, 1924 given model/range links.
+2026-12-09 22:16:03 UTC Main menu updated: 7 sections, 1297 links.

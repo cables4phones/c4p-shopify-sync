@@ -5,6 +5,7 @@
  * Cron (every 10 minutes):   php /path/to/c4p-shopify-sync/sync.php
  * Start a full run now:      php sync.php full
  * Stock/price-only run now:  php sync.php light
+ * Tidy names/links/menu now: php sync.php organise
  * Show progress:             php sync.php status
  * Check both connections:    php sync.php test
  * Web cron (if no CLI cron): https://your-site/c4p-shopify-sync/sync.php?key=CRON_KEY
@@ -66,5 +67,5 @@ if ( 'test' === $cmd ) {
 	}
 	exit( $ok ? 0 : 1 );
 }
-$engine->run( in_array( $cmd, array( 'full', 'light' ), true ) ? $cmd : '' );
+$engine->run( in_array( $cmd, array( 'full', 'light', 'organise' ), true ) ? $cmd : '' );
 echo $engine->status(); // phpcs:ignore

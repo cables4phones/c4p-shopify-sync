@@ -99,6 +99,13 @@ final class C4P_Engine {
 		$this->deadline = time() + max( 30, (int) $this->cfg['max_seconds'] );
 		try {
 			$this->trim_log();
+			// A file data/organise.request (uploaded on GitHub) asks the next run to tidy names, links and the menu.
+			if ( is_file( $this->dir . '/organise.request' ) ) {
+				@unlink( $this->dir . '/organise.request' ); // phpcs:ignore
+				if ( empty( $this->state['org'] ) ) {
+					$force = 'organise';
+				}
+			}
 			if ( 'organise' === $force ) {
 				$this->state['org'] = array( 'stage' => 'rename', 'pos' => 0, 'renamed' => 0, 'linked' => 0 );
 				$this->log( 'Started tidying the shop: clean collection names, model links and the menu.' );

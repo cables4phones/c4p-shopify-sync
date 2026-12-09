@@ -99,7 +99,18 @@ final class C4P_Engine {
 		$this->deadline = time() + max( 30, (int) $this->cfg['max_seconds'] );
 		try {
 			$this->trim_log();
-			$this->maybe_start( $force );
+			if ( 'organise' === $force ) {
+				$this->state['org'] = array( 'stage' => 'rename', 'pos' => 0, 'renamed' => 0, 'linked' => 0 );
+				$this->log( 'Started tidying the shop: clean collection names, model links and the menu.' );
+			}
+			if ( ! empty( $this->state['org'] ) ) {
+				$this->setup();
+				while ( $this->time_left() && ! empty( $this->state['org'] ) ) {
+					$this->step_organise();
+					$this->save();
+				}
+			}
+			$this->maybe_start( 'organise' === $force ? '' : $force );
 			$job = isset( $this->state['job'] ) ? $this->state['job'] : null;
 			if ( ! $job || 'running' !== $job['state'] ) {
 				return;
@@ -195,6 +206,9 @@ final class C4P_Engine {
 
 	private function next_phase() {
 		$j   = &$this->state['job'];
+		if ( 'collections' === $j['phase'] && empty( $this->state['org'] ) ) {
+			$this->state['org'] = array( 'stage' => 'rename', 'pos' => 0, 'renamed' => 0, 'linked' => 0 ); // weekly: names, links, menu
+		}
 		$i   = array_search( $j['phase'], $j['phases'], true );
 		$nxt = ( false !== $i && isset( $j['phases'][ $i + 1 ] ) ) ? $j['phases'][ $i + 1 ] : 'done';
 		if ( 'done' === $nxt && ! empty( $j['full'] ) && ! in_array( 'collections', $j['phases'], true ) ) {
@@ -473,8 +487,7 @@ final class C4P_Engine {
 			// otherwise create it with a slightly different web address.
 			$ex   = $this->sh->gql( 'query($h: String!) { collectionByHandle(handle: $h) { id title handle ruleSet { rules { column } } } }', array( 'h' => $handle ) );
 			$c    = isset( $ex['collectionByHandle'] ) ? $ex['collectionByHandle'] : null;
-			$norm = function ( $t ) { return preg_replace( '/[^a-z0-9]+/', '', strtolower( C4P_Rules::decode( $t ) ) ); };
-			if ( $c && $norm( $c['title'] ) === $norm( $title ) ) {
+			if ( $c ) { // same web address = same category (its shop name may have been tidied)
 				$info = array( 'id' => $c['id'], 'handle' => $c['handle'], 'manual' => empty( $c['ruleSet'] ) );
 				$this->state['collections'][ $key ] = $info;
 				return $info;
@@ -1125,6 +1138,205 @@ final class C4P_Engine {
 			}
 		}
 		$j['cpos'] = $pos + count( $batch );
+	}
+
+	/* ================= shop tidy: clean names, model links, menu ================= */
+
+	private $org_plan = null;
+
+	private function org_plan() {
+		if ( null !== $this->org_plan ) {
+			return $this->org_plan;
+		}
+		$sets = array();
+		foreach ( $this->map as $e ) {
+			if ( ! empty( $e['tags'] ) && ( ! isset( $e['status'] ) || 'ARCHIVED' !== $e['status'] ) ) {
+				$sets[] = $e['tags'];
+			}
+		}
+		list( $parents, $count, $names ) = C4P_Rules::tag_tree( $sets );
+		$disp = C4P_Rules::display_names( $names, $parents, $count );
+		$kids = array();
+		foreach ( $parents as $k => $p ) {
+			if ( ! C4P_Rules::is_junk_tag( $k ) && isset( $this->state['collections'][ $k ] ) ) {
+				$kids[ $p ][] = $k;
+			}
+		}
+		$this->org_plan = compact( 'parents', 'count', 'names', 'disp', 'kids' );
+		return $this->org_plan;
+	}
+
+	private function links_html( $key ) {
+		$pl = $this->org_plan();
+		if ( empty( $pl['kids'][ $key ] ) ) {
+			return '';
+		}
+		$list = $pl['kids'][ $key ];
+		usort( $list, function ( $a, $b ) use ( $pl ) { return strnatcasecmp( $pl['disp'][ $a ], $pl['disp'][ $b ] ); } );
+		$li = array();
+		foreach ( array_slice( $list, 0, 250 ) as $k ) {
+			$li[] = '<li><a href="/collections/' . $this->state['collections'][ $k ]['handle'] . '">' . htmlspecialchars( $pl['disp'][ $k ], ENT_QUOTES ) . '</a></li>';
+		}
+		return '<!--c4p-links--><div class="c4p-subcats"><h3>Shop by model / range</h3><ul style="columns:2 220px;list-style:none;padding:0">' . implode( '', $li ) . '</ul></div><!--/c4p-links-->';
+	}
+
+	private function step_organise() {
+		$o = &$this->state['org'];
+		if ( 'rename' === $o['stage'] ) {
+			$pl    = $this->org_plan();
+			$all   = array_keys( isset( $this->state['collections'] ) ? $this->state['collections'] : array() );
+			$batch = array_slice( $all, (int) $o['pos'], 50 );
+			if ( ! $batch ) {
+				$this->log( 'Collections tidied: ' . (int) $o['renamed'] . ' renamed, ' . (int) $o['linked'] . ' given model/range links.' );
+				$o['stage'] = 'menu';
+				return;
+			}
+			$ids = array();
+			foreach ( $batch as $k ) {
+				$ids[] = $this->state['collections'][ $k ]['id'];
+			}
+			$d = $this->sh->gql(
+				'query($ids: [ID!]!) { nodes(ids: $ids) { ... on Collection { id title descriptionHtml seo { title } } } }',
+				array( 'ids' => $ids )
+			);
+			$byid = array();
+			foreach ( (array) $d['nodes'] as $n ) {
+				if ( ! empty( $n['id'] ) ) {
+					$byid[ $n['id'] ] = $n;
+				}
+			}
+			foreach ( $batch as $k ) {
+				$c = isset( $byid[ $this->state['collections'][ $k ]['id'] ] ) ? $byid[ $this->state['collections'][ $k ]['id'] ] : null;
+				if ( ! $c || ! isset( $pl['disp'][ $k ] ) ) {
+					continue;
+				}
+				$input = array( 'id' => $c['id'] );
+				$title = $pl['disp'][ $k ];
+				if ( $title !== C4P_Rules::decode( $c['title'] ) ) {
+					$input['title'] = $title;
+					if ( C4P_Rules::is_our_seo_title( isset( $c['seo']['title'] ) ? $c['seo']['title'] : '' ) ) {
+						$input['seo'] = array( 'title' => $title . ' | ' . $this->cfg['store_name'] );
+					}
+				}
+				$html  = (string) $c['descriptionHtml'];
+				$clean = trim( preg_replace( '/<!--c4p-links-->.*?<!--\/c4p-links-->/s', '', $html ) );
+				$links = $this->links_html( $k );
+				$new   = $links ? trim( $clean . "\n" . $links ) : $clean;
+				if ( $new !== trim( $html ) ) {
+					$input['descriptionHtml'] = $new;
+				}
+				if ( count( $input ) < 2 ) {
+					continue;
+				}
+				try {
+					$u = $this->sh->gql( 'mutation($input: CollectionInput!) { collectionUpdate(input: $input) { userErrors { field message } } }', array( 'input' => $input ) );
+					C4P_Shopify::check( $u['collectionUpdate'], 'Update collection ' . $title );
+					if ( isset( $input['title'] ) ) {
+						$o['renamed']++;
+					}
+					if ( isset( $input['descriptionHtml'] ) && $links ) {
+						$o['linked']++;
+					}
+				} catch ( Throwable $e ) {
+					$this->log( 'Collection "' . $title . '" not tidied: ' . substr( $e->getMessage(), 0, 160 ) );
+				}
+			}
+			$o['pos'] = (int) $o['pos'] + count( $batch );
+			return;
+		}
+		if ( 'menu' === $o['stage'] ) {
+			try {
+				$this->build_menu();
+			} catch ( Throwable $e ) {
+				$msg = $e->getMessage();
+				if ( preg_match( '/access|scope|permission|denied/i', $msg ) ) {
+					$this->log( 'Menu not updated: the Shopify app needs the "online store navigation" permission (read/write_online_store_navigation). ' . substr( $msg, 0, 120 ) );
+				} else {
+					$this->log( 'Menu not updated: ' . substr( $msg, 0, 300 ) );
+				}
+			}
+			unset( $this->state['org'] );
+		}
+	}
+
+	private function build_menu() {
+		$pl = $this->org_plan();
+		// Collections that have products and are on the Online Store.
+		$live = array();
+		foreach ( $pl['count'] as $k => $n ) {
+			$live[ $k ] = $n > 0 && isset( $this->state['collections'][ $k ] );
+		}
+		$col  = $this->state['collections'];
+		$item = function ( $k, $children ) use ( $pl, $col ) {
+			return array( 'title' => $pl['disp'][ $k ], 'type' => 'COLLECTION', 'resourceId' => $col[ $k ]['id'], 'items' => $children );
+		};
+		$d = $this->sh->gql(
+			'{ menus(first: 50) { nodes { id handle title items { id title type resourceId url tags items { id title type resourceId url tags items { id title type resourceId url tags } } } } } }'
+		);
+		$menu = null;
+		foreach ( (array) $d['menus']['nodes'] as $m ) {
+			if ( 'main-menu' === $m['handle'] ) {
+				$menu = $m;
+			}
+		}
+		if ( ! $menu ) {
+			throw new RuntimeException( 'main menu not found' );
+		}
+		$keep_item = function ( $it ) use ( &$keep_item ) {
+			$o = array( 'id' => $it['id'], 'title' => $it['title'], 'type' => $it['type'], 'items' => array_map( $keep_item, isset( $it['items'] ) ? (array) $it['items'] : array() ) );
+			if ( ! empty( $it['resourceId'] ) ) {
+				$o['resourceId'] = $it['resourceId'];
+			} elseif ( ! empty( $it['url'] ) && 'HTTP' === $it['type'] ) {
+				$o['url'] = $it['url'];
+			}
+			if ( ! empty( $it['tags'] ) ) {
+				$o['tags'] = $it['tags'];
+			}
+			return $o;
+		};
+		foreach ( array( 30, 15, 8, 0 ) as $cap ) {
+			$tree = C4P_Rules::menu_tree( $pl['parents'], $pl['count'], $pl['disp'], $live, 30 );
+			$ours = array();
+			$ids  = array();
+			foreach ( $tree as $r ) {
+				$l2 = array();
+				foreach ( $r['children'] as $b ) {
+					$l3 = array();
+					foreach ( array_slice( $b['children'], 0, $cap ) as $c ) {
+						$l3[] = $item( $c['key'], array() );
+					}
+					$l2[] = $item( $b['key'], $l3 );
+				}
+				$ours[]                       = $item( $r['key'], $l2 );
+				$ids[ $col[ $r['key'] ]['id'] ] = true;
+			}
+			// Keep the menu's other links (Home, Contact...): ours go after "Home".
+			$before = array();
+			$after  = array();
+			foreach ( (array) $menu['items'] as $it ) {
+				if ( ! empty( $it['resourceId'] ) && isset( $ids[ $it['resourceId'] ] ) ) {
+					continue;
+				}
+				if ( 'FRONTPAGE' === $it['type'] && ! $after && ! $before ) {
+					$before[] = $keep_item( $it );
+				} else {
+					$after[] = $keep_item( $it );
+				}
+			}
+			$items = array_merge( $before, $ours, $after );
+			$u     = $this->sh->gql(
+				'mutation($id: ID!, $title: String!, $handle: String, $items: [MenuItemUpdateInput!]!) { menuUpdate(id: $id, title: $title, handle: $handle, items: $items) { menu { id } userErrors { field message } } }',
+				array( 'id' => $menu['id'], 'title' => $menu['title'], 'handle' => $menu['handle'], 'items' => $items )
+			);
+			if ( empty( $u['menuUpdate']['userErrors'] ) ) {
+				$n = 0;
+				array_walk_recursive( $ours, function ( $v, $key ) use ( &$n ) { if ( 'resourceId' === $key ) { $n++; } } );
+				$this->log( 'Main menu updated: ' . count( $ours ) . ' sections, ' . $n . ' links.' );
+				return;
+			}
+			$this->log( 'Menu with ' . $cap . ' ranges per brand refused (' . substr( json_encode( $u['menuUpdate']['userErrors'] ), 0, 200 ) . ') - trying a smaller one.' );
+		}
+		throw new RuntimeException( 'Shopify refused every menu size.' );
 	}
 
 	/* ================= status ================= */

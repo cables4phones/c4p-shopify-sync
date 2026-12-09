@@ -449,7 +449,9 @@ final class C4P_Rules {
 			return array();
 		}
 		$out = array();
-		foreach ( preg_split( '/\s+\/\s+|,|\s+&\s+|\s+and\s+/u', $m[1] ) as $model ) {
+		$list = preg_replace( '/\([^)]*\)/u', ' ', $m[1] );
+		foreach ( preg_split( '/\s+\/\s+|,|\s+&\s+|\s+and\s+/u', $list ) as $model ) {
+			$model = str_replace( array( '(', ')' ), ' ', $model );
 			$model = preg_replace( '/\([^)]*\)?/u', ' ', $model );
 			$model = preg_replace( '/\b(refurbished|aftermarket|genuine|oem|premium|service pack|all colou?rs|with|without|frame)\b.*$/iu', '', $model );
 			$model = trim( preg_replace( '/\s+/u', ' ', $model ), " -.,;" );
@@ -577,5 +579,315 @@ final class C4P_Rules {
 	public static function is_our_seo_title( $t ) {
 		$t = trim( (string) $t );
 		return '' === $t || false !== strpos( $t, '| Best UK Price' ) || false !== strpos( $t, '| Cables 4 Phones' );
+	}
+
+	/* ---------------- Collection names, tree and menu ---------------- */
+
+	const SUFFIXES = array( 'LCD Assembly Screens & Digitisers', 'Board Components', 'Spare Parts', 'Accessories', 'Game Console Parts', 'Game Console', 'Tools & Supplies' );
+
+	/**
+	 * Category tree worked out from the products: B is the parent of A when every product in A is also in B
+	 * and B is the smallest such category. $sets: list of tag lists (one per product).
+	 * Returns array( parents[lower] => lower parent, counts[lower] => products, names[lower] => tag ).
+	 */
+	public static function tag_tree( array $sets ) {
+		$names = array();
+		$count = array();
+		$inter = array();
+		foreach ( $sets as $tags ) {
+			$low = array();
+			foreach ( (array) $tags as $t ) {
+				$t = trim( (string) $t );
+				if ( '' === $t ) {
+					continue;
+				}
+				$k           = strtolower( $t );
+				$names[ $k ] = isset( $names[ $k ] ) ? $names[ $k ] : $t;
+				$low[ $k ]   = true;
+			}
+			foreach ( $low as $k => $_ ) {
+				$count[ $k ] = ( isset( $count[ $k ] ) ? $count[ $k ] : 0 ) + 1;
+				$inter[ $k ] = isset( $inter[ $k ] ) ? array_intersect_key( $inter[ $k ], $low ) : $low;
+			}
+		}
+		$parents = array();
+		foreach ( $inter as $k => $sup ) {
+			// 1) built from a parent name ("Apple Spare Parts iPad" is under "Apple Spare Parts")
+			$words = '' === self::suffix_of( $names[ $k ] ) ? preg_split( '/\s+/', $k ) : array();
+			for ( $i = count( $words ) - 1; $i > 0; $i-- ) {
+				$cand = implode( ' ', array_slice( $words, 0, $i ) );
+				if ( isset( $names[ $cand ] ) && isset( $sup[ $cand ] ) ) {
+					$parents[ $k ] = $cand;
+					continue 2;
+				}
+			}
+			// 2) otherwise the smallest category holding all its products - for "... Spare Parts" style names only
+			//    one of the same kind (a Spare Parts model sits under the brand's Spare Parts, never under an LCD one).
+			$suf   = strtolower( self::suffix_of( $names[ $k ] ) );
+			$brand = strtok( preg_replace( '/^others\s+/', '', $k ), ' ' );
+			$best  = null;
+			$score = null;
+			foreach ( $sup as $a => $_ ) {
+				if ( $a === $k || self::is_junk_tag( $a ) || ( $count[ $a ] === $count[ $k ] && strlen( $a ) >= strlen( $k ) ) ) {
+					continue; // same products: the shorter name is the parent, never both ways
+				}
+				if ( '' !== $suf && strtolower( self::suffix_of( $names[ $a ] ) ) !== $suf ) {
+					continue;
+				}
+				$same = ( strtok( preg_replace( '/^others\s+/', '', $a ), ' ' ) === $brand || $a === $suf ) ? 0 : 1;
+				$sc   = array( $same, $count[ $a ], -strlen( $a ) );
+				if ( null === $score || $sc < $score ) {
+					$best  = $a;
+					$score = $sc;
+				}
+			}
+			if ( null !== $best ) {
+				$parents[ $k ] = $best;
+			}
+		}
+		// Categories shared by two sections (e.g. "Samsung" under Pre-Owned Devices and Board Components)
+		// go under the one holding most of their products.
+		$orphans = array();
+		foreach ( $names as $k => $_ ) {
+			if ( ! isset( $parents[ $k ] ) && '' === self::suffix_of( $names[ $k ] ) ) {
+				$orphans[ $k ] = array();
+			}
+		}
+		if ( $orphans ) {
+			foreach ( $sets as $tags ) {
+				$low = array_unique( array_map( 'strtolower', array_map( 'trim', (array) $tags ) ) );
+				foreach ( $low as $k ) {
+					if ( isset( $orphans[ $k ] ) ) {
+						foreach ( $low as $a ) {
+							if ( $a !== $k ) {
+								$orphans[ $k ][ $a ] = ( isset( $orphans[ $k ][ $a ] ) ? $orphans[ $k ][ $a ] : 0 ) + 1;
+							}
+						}
+					}
+				}
+			}
+			foreach ( $orphans as $k => $co ) {
+				$best = null;
+				foreach ( $co as $a => $n ) {
+					if ( ! self::is_junk_tag( $a ) && $count[ $a ] > $count[ $k ] && $n >= 0.6 * $count[ $k ] && ( null === $best || $n > $co[ $best ] || ( $n === $co[ $best ] && $count[ $a ] < $count[ $best ] ) ) ) {
+						$best = $a;
+					}
+				}
+				if ( null !== $best ) {
+					$parents[ $k ] = $best;
+				}
+			}
+		}
+		return array( $parents, $count, $names );
+	}
+
+	private static function suffix_of( $t ) {
+		foreach ( self::SUFFIXES as $s ) {
+			if ( 0 === strcasecmp( substr( $t, -strlen( $s ) - 1 ), ' ' . $s ) || 0 === strcasecmp( $t, $s ) ) {
+				return $s;
+			}
+		}
+		return '';
+	}
+
+	/** "Apple iPad Mini" + "iPad Mini 2 (2013)" -> "Apple iPad Mini 2 (2013)" */
+	private static function join_names( $base, $rest ) {
+		if ( '' === trim( $base ) ) {
+			return trim( $rest );
+		}
+		$b = preg_split( '/\s+/', trim( $base ) );
+		$r = preg_split( '/\s+/', trim( $rest ) );
+		if ( ! $r || '' === $r[0] ) {
+			return trim( $base );
+		}
+		if ( 0 === strcasecmp( $b[0], $r[0] ) ) {
+			return trim( $rest ); // rest already starts with the brand
+		}
+		// A series letter ("Galaxy S" of "Galaxy S Series") that the model repeats ("S21") is dropped.
+		$last = end( $b );
+		if ( count( $b ) > 1 && strlen( $last ) <= 2 ) {
+			foreach ( $r as $w ) {
+				if ( 0 === stripos( $w, $last ) ) {
+					array_pop( $b );
+					break;
+				}
+			}
+		}
+		for ( $k = count( $b ); $k > 0; $k-- ) {
+			$tail = strtolower( implode( '', array_slice( $b, -$k ) ) );
+			$used = '';
+			for ( $j = 0; $j < count( $r ) && strlen( $used ) < strlen( $tail ); $j++ ) {
+				$used .= strtolower( $r[ $j ] );
+			}
+			if ( $used === $tail && $j < count( $r ) + 1 && ( $k > 1 || $j > 1 || 0 === strcasecmp( end( $b ), $r[0] ) ) ) {
+				return implode( ' ', array_merge( $b, array_slice( $r, $j ) ) );
+			}
+		}
+		for ( $k = min( count( $b ), count( $r ) ); $k > 0; $k-- ) {
+			if ( 0 === strcasecmp( implode( ' ', array_slice( $b, -$k ) ), implode( ' ', array_slice( $r, 0, $k ) ) ) ) {
+				return implode( ' ', array_merge( $b, array_slice( $r, $k ) ) );
+			}
+		}
+		return implode( ' ', array_merge( $b, $r ) );
+	}
+
+
+	/** Tags left by an old model split, e.g. "Samsung 2021) Spare Parts" - they empty out and are never shown in menus. */
+	public static function is_junk_tag( $t ) {
+		return substr_count( $t, ')' ) > substr_count( $t, '(' ) || substr_count( $t, '(' ) > substr_count( $t, ')' );
+	}
+
+	public static function tidy_name( $t ) {
+		$t = trim( preg_replace( '/\s+/u', ' ', (string) $t ) );
+		if ( preg_match( '/^Others (Spare Parts|Accessories|Board Components|LCD Assembly Screens & Digitisers)$/', $t, $m ) ) {
+			return 'Other Brands ' . $m[1];
+		}
+		if ( preg_match( '/\bOthers\b/', $t ) && 'Others' !== $t ) {
+			$t = trim( preg_replace( '/\s+/u', ' ', preg_replace( '/\bOthers\b/', ' ', $t ) ) );
+		}
+		// unmatched ")" left by an old model split, e.g. "Samsung 2021) A52 5G Spare Parts"
+		if ( substr_count( $t, ')' ) > substr_count( $t, '(' ) ) {
+			$t = trim( preg_replace( '/\s+/u', ' ', preg_replace( '/(^|\s)[^\s(]*\)(?=\s|$)/u', ' ', $t ) ) );
+		}
+		return $t;
+	}
+
+	/**
+	 * Clean shop names for every category: "Apple Spare Parts iPad iPad Mini iPad Mini 2 (2013)" ->
+	 * "Apple iPad Mini 2 (2013) Spare Parts". Tags (and so the collection rules and web addresses) stay the same.
+	 */
+	public static function display_names( array $names, array $parents, array $count = array() ) {
+		$out  = array();
+		$keys = array_keys( $names );
+		usort( $keys, function ( $a, $b ) { return strlen( $a ) - strlen( $b ); } );
+		$byk = array_flip( $keys );
+		$get = function ( $k, $depth = 0 ) use ( &$get, &$out, $names, $parents, $byk ) {
+			if ( isset( $out[ $k ] ) ) {
+				return $out[ $k ];
+			}
+			$label = $names[ $k ];
+			$res   = $label;
+			if ( self::is_junk_tag( $label ) ) {
+				$out[ $k ] = $label;
+				return $label;
+			}
+			if ( $depth < 12 && '' === self::suffix_of( $label ) ) {
+				// The name it was built from ("Apple Spare Parts iPad" + " iPad Mini"), else its place in the tree.
+				$p     = '';
+				$words = preg_split( '/\s+/', $label );
+				for ( $i = count( $words ) - 1; $i > 0; $i-- ) {
+					$cand = strtolower( implode( ' ', array_slice( $words, 0, $i ) ) );
+					if ( isset( $names[ $cand ] ) && ! self::is_junk_tag( $cand ) ) {
+						$p = $cand;
+						break;
+					}
+				}
+				$rest = '' !== $p ? trim( substr( $label, strlen( $names[ $p ] ) ) ) : $label;
+				if ( '' === $p && isset( $parents[ $k ] ) ) {
+					$p = $parents[ $k ];
+				}
+				if ( '' !== $p ) {
+					$pd  = $get( $p, $depth + 1 );
+					$suf = self::suffix_of( $pd );
+					if ( '' !== $suf && 0 === strcasecmp( $rest, 'Others' ) ) {
+						$out[ $k ] = 'Other ' . $pd;
+						return $out[ $k ];
+					}
+					if ( '' !== $suf && strcasecmp( $pd, $suf ) ) {
+						$base = trim( preg_replace( '/\s+Series$/i', '', substr( $pd, 0, -strlen( $suf ) - 1 ) ) );
+						$base = trim( preg_replace( '/^Other Brands\b/', '', $base ) );
+						$rest = trim( preg_replace( '/\s+' . preg_quote( $suf, '/' ) . '$/i', '', $rest ) );
+						$res  = self::join_names( $base, $rest ) . ' ' . $suf;
+					}
+				}
+			}
+			$out[ $k ] = self::tidy_name( $res );
+			return $out[ $k ];
+		};
+		foreach ( $keys as $k ) {
+			$get( $k );
+		}
+		// Two categories must not end up with the same name: the one already called that keeps it,
+		// the others keep their own (tidied) name.
+		$seen = array();
+		foreach ( $out as $k => $d ) {
+			$seen[ strtolower( $d ) ][] = $k;
+		}
+		foreach ( $seen as $d => $ks ) {
+			if ( count( $ks ) < 2 ) {
+				continue;
+			}
+			// The bigger category keeps the name; the other becomes "... Compatible Spare Parts".
+			$keep = $ks[0];
+			foreach ( $ks as $k ) {
+				$ck = isset( $count[ $k ] ) ? $count[ $k ] : 0;
+				$cb = isset( $count[ $keep ] ) ? $count[ $keep ] : 0;
+				if ( $ck > $cb ) {
+					$keep = $k; // the category with most products keeps the name
+				}
+			}
+			foreach ( $ks as $k ) {
+				if ( $k === $keep ) {
+					continue;
+				}
+				$suf = self::suffix_of( $out[ $k ] );
+				$alt = '' !== $suf && strcasecmp( $out[ $k ], $suf ) ? trim( substr( $out[ $k ], 0, -strlen( $suf ) ) ) . ' Compatible ' . $suf : '';
+				if ( '' === $alt || isset( $seen[ strtolower( $alt ) ] ) ) {
+					$alt = self::tidy_name( $names[ $k ] );
+					$alt = strtolower( $alt ) === $d ? $names[ $k ] : $alt;
+				}
+				$out[ $k ]                    = $alt;
+				$seen[ strtolower( $alt ) ][] = $k;
+			}
+		}
+		return $out;
+	}
+
+	/**
+	 * Shop menu: main sections -> brands -> ranges (Shopify menus have 3 levels).
+	 * Returns list of array( key, children => list ). $live[lower] = true when the collection has products and is shown.
+	 */
+	public static function menu_tree( array $parents, array $count, array $disp, array $live, $max_children = 30 ) {
+		$order = array( 'spare parts', 'lcd assembly screens & digitisers', 'board components', 'accessories', 'pre-owned devices', 'game console', 'tools & supplies' );
+		$kids  = array();
+		foreach ( $parents as $k => $p ) {
+			if ( ! empty( $live[ $k ] ) && ! self::is_junk_tag( $k ) ) {
+				$kids[ $p ][] = $k;
+			}
+		}
+		$pick = function ( $p, $level ) use ( $kids, $count, $disp, $max_children ) {
+			$list = isset( $kids[ $p ] ) ? $kids[ $p ] : array();
+			$suf  = self::suffix_of( $disp[ $p ] );
+			if ( 2 === $level && '' !== $suf ) {
+				// brands only: "Apple Spare Parts", not single models that happen to sit at this level
+				$list = array_values( array_filter( $list, function ( $k ) use ( $disp, $suf ) {
+					$base = trim( substr( $disp[ $k ], 0, -strlen( $suf ) ) );
+					return ( '' !== $base && ! preg_match( '/\s/', $base ) ) || preg_match( '/^(Apple (iPhone|iPad|MacBook|Watch|iMac|Mac & Watch)|Samsung Galaxy|Google Pixel|Other Brands|T-Mobile)$/i', $base );
+				} ) );
+			} elseif ( 2 === $level ) {
+				$list = array_values( array_filter( $list, function ( $k ) use ( $kids, $count ) {
+					return ! empty( $kids[ $k ] ) || $count[ $k ] >= 10;
+				} ) );
+			}
+			usort( $list, function ( $a, $b ) use ( $count ) { return $count[ $b ] - $count[ $a ]; } );
+			$list = array_slice( $list, 0, $max_children );
+			usort( $list, function ( $a, $b ) use ( $disp ) { return strnatcasecmp( $disp[ $a ], $disp[ $b ] ); } );
+			return $list;
+		};
+		$roots = array();
+		foreach ( $order as $r ) {
+			if ( ! empty( $live[ $r ] ) ) {
+				$roots[] = $r;
+			}
+		}
+		$menu = array();
+		foreach ( $roots as $r ) {
+			$l2 = array();
+			foreach ( $pick( $r, 2 ) as $b ) {
+				$l2[] = array( 'key' => $b, 'children' => array_map( function ( $k ) { return array( 'key' => $k, 'children' => array() ); }, $pick( $b, 3 ) ) );
+			}
+			$menu[] = array( 'key' => $r, 'children' => $l2 );
+		}
+		return $menu;
 	}
 }

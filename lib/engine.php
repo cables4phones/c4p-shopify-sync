@@ -107,7 +107,7 @@ final class C4P_Engine {
 				}
 			}
 			if ( 'organise' === $force ) {
-				$this->state['org'] = array( 'stage' => 'rename', 'pos' => 0, 'renamed' => 0, 'linked' => 0 );
+				$this->state['org'] = array( 'stage' => 'menu', 'pos' => 0, 'renamed' => 0, 'linked' => 0 );
 				$this->log( 'Started tidying the shop: clean collection names, model links and the menu.' );
 			}
 			if ( ! empty( $this->state['org'] ) ) {
@@ -214,7 +214,7 @@ final class C4P_Engine {
 	private function next_phase() {
 		$j   = &$this->state['job'];
 		if ( 'collections' === $j['phase'] && empty( $this->state['org'] ) ) {
-			$this->state['org'] = array( 'stage' => 'rename', 'pos' => 0, 'renamed' => 0, 'linked' => 0 ); // weekly: names, links, menu
+			$this->state['org'] = array( 'stage' => 'menu', 'pos' => 0, 'renamed' => 0, 'linked' => 0 ); // weekly: names, links, menu
 		}
 		$i   = array_search( $j['phase'], $j['phases'], true );
 		$nxt = ( false !== $i && isset( $j['phases'][ $i + 1 ] ) ) ? $j['phases'][ $i + 1 ] : 'done';
@@ -1194,8 +1194,8 @@ final class C4P_Engine {
 			$all   = array_keys( isset( $this->state['collections'] ) ? $this->state['collections'] : array() );
 			$batch = array_slice( $all, (int) $o['pos'], 50 );
 			if ( ! $batch ) {
-				$this->log( 'Collections tidied: ' . (int) $o['renamed'] . ' renamed, ' . (int) $o['linked'] . ' given model/range links.' );
-				$o['stage'] = 'menu';
+				$this->log( 'Collections tidied: ' . (int) $o['renamed'] . ' renamed, ' . (int) $o['linked'] . ' given model/range links, ' . (int) ( isset( $o['pictured'] ) ? $o['pictured'] : 0 ) . ' given a picture.' );
+				unset( $this->state['org'] );
 				return;
 			}
 			$ids = array();
@@ -1203,7 +1203,7 @@ final class C4P_Engine {
 				$ids[] = $this->state['collections'][ $k ]['id'];
 			}
 			$d = $this->sh->gql(
-				'query($ids: [ID!]!) { nodes(ids: $ids) { ... on Collection { id title descriptionHtml seo { title } } } }',
+				'query($ids: [ID!]!) { nodes(ids: $ids) { ... on Collection { id title descriptionHtml seo { title } image { url } products(first: 5) { nodes { featuredMedia { preview { image { url } } } } } } } }',
 				array( 'ids' => $ids )
 			);
 			$byid = array();
@@ -1225,6 +1225,15 @@ final class C4P_Engine {
 						$input['seo'] = array( 'title' => $title . ' | ' . $this->cfg['store_name'] );
 					}
 				}
+				// No picture of its own: use one of its products' photos (the theme shows a placeholder otherwise).
+				if ( empty( $c['image']['url'] ) && ! empty( $c['products']['nodes'] ) ) {
+					foreach ( $c['products']['nodes'] as $pn ) {
+						if ( ! empty( $pn['featuredMedia']['preview']['image']['url'] ) ) {
+							$input['image'] = array( 'src' => $pn['featuredMedia']['preview']['image']['url'], 'altText' => $title );
+							break;
+						}
+					}
+				}
 				$html  = (string) $c['descriptionHtml'];
 				$clean = trim( preg_replace( '/<!--c4p-links-->.*?<!--\/c4p-links-->/s', '', $html ) );
 				$links = $this->links_html( $k );
@@ -1244,6 +1253,9 @@ final class C4P_Engine {
 					if ( isset( $input['descriptionHtml'] ) && $links ) {
 						$o['linked']++;
 					}
+					if ( isset( $input['image'] ) ) {
+						$o['pictured'] = ( isset( $o['pictured'] ) ? $o['pictured'] : 0 ) + 1;
+					}
 				} catch ( Throwable $e ) {
 					$this->log( 'Collection "' . $title . '" not tidied: ' . substr( $e->getMessage(), 0, 160 ) );
 				}
@@ -1262,7 +1274,7 @@ final class C4P_Engine {
 					$this->log( 'Menu not updated: ' . substr( $msg, 0, 300 ) );
 				}
 			}
-			unset( $this->state['org'] );
+			$o['stage'] = 'rename'; // menu first (quick), then names, links and pictures
 		}
 	}
 

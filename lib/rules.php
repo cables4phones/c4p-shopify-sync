@@ -869,6 +869,16 @@ final class C4P_Rules {
 					return ! empty( $kids[ $k ] ) || $count[ $k ] >= 10;
 				} ) );
 			}
+			// Never the "... Compatible ..." duplicates of a range.
+			$list = array_values( array_filter( $list, function ( $k ) use ( $disp ) { return false === stripos( $disp[ $k ], ' Compatible ' ); } ) );
+			if ( 3 === $level ) {
+				// Ranges first: the MobileSentrix sub-categories of the brand (iPhone, iPad, MacBook...),
+				// not the single models that also sit under it.
+				$ranges = array_values( array_filter( $list, function ( $k ) use ( $p ) { return 0 === strpos( $k, $p . ' ' ); } ) );
+				if ( count( $ranges ) >= 2 ) {
+					$list = $ranges;
+				}
+			}
 			usort( $list, function ( $a, $b ) use ( $count ) { return $count[ $b ] - $count[ $a ]; } );
 			$list = array_slice( $list, 0, $max_children );
 			usort( $list, function ( $a, $b ) use ( $disp ) { return strnatcasecmp( $disp[ $a ], $disp[ $b ] ); } );

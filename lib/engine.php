@@ -12,6 +12,8 @@
  */
 
 final class C4P_Engine {
+	const ORG_VERSION = '2026-12-16-short-names';
+
 
 	private $cfg;
 	private $dir;
@@ -105,6 +107,11 @@ final class C4P_Engine {
 				if ( empty( $this->state['org'] ) ) {
 					$force = 'organise';
 				}
+			}
+			// When the menu/name rules change (new version below), the next run rebuilds them by itself.
+			if ( empty( $this->state['org'] ) && ( isset( $this->state['org_version'] ) ? $this->state['org_version'] : '' ) !== self::ORG_VERSION ) {
+				$this->state['org_version'] = self::ORG_VERSION;
+				$force                      = 'organise';
 			}
 			if ( 'organise' === $force ) {
 				$this->state['org'] = array( 'stage' => 'menu', 'pos' => 0, 'renamed' => 0, 'linked' => 0 );

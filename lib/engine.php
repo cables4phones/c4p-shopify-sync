@@ -1286,8 +1286,12 @@ final class C4P_Engine {
 			$live[ $k ] = $n > 0 && isset( $this->state['collections'][ $k ] );
 		}
 		$col  = $this->state['collections'];
-		$item = function ( $k, $children ) use ( $pl, $col ) {
-			return array( 'title' => $pl['disp'][ $k ], 'type' => 'COLLECTION', 'resourceId' => $col[ $k ]['id'], 'items' => $children );
+		$item = function ( $k, $children, $section = '', $parent = '' ) use ( $pl, $col ) {
+			$title = $pl['disp'][ $k ];
+			if ( '' !== $section ) {
+				$title = C4P_Rules::short_label( $title, $pl['disp'][ $section ], '' !== $parent ? $pl['disp'][ $parent ] : '' );
+			}
+			return array( 'title' => $title, 'type' => 'COLLECTION', 'resourceId' => $col[ $k ]['id'], 'items' => $children );
 		};
 		$d = $this->sh->gql(
 			'{ menus(first: 50) { nodes { id handle title items { id title type resourceId url tags items { id title type resourceId url tags items { id title type resourceId url tags } } } } } }'
@@ -1322,9 +1326,9 @@ final class C4P_Engine {
 				foreach ( $r['children'] as $b ) {
 					$l3 = array();
 					foreach ( array_slice( $b['children'], 0, $cap ) as $c ) {
-						$l3[] = $item( $c['key'], array() );
+						$l3[] = $item( $c['key'], array(), $r['key'], $b['key'] );
 					}
-					$l2[] = $item( $b['key'], $l3 );
+					$l2[] = $item( $b['key'], $l3, $r['key'] );
 				}
 				$ours[]                       = $item( $r['key'], $l2 );
 				$ids[ $col[ $r['key'] ]['id'] ] = true;

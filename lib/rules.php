@@ -900,4 +900,27 @@ final class C4P_Rules {
 		}
 		return $menu;
 	}
+
+	/** Short menu label inside its section: "Apple iPhone Spare Parts" under "Apple Spare Parts" (in "Spare Parts") -> "iPhone". */
+	public static function short_label( $title, $section = '', $parent = '' ) {
+		$t = trim( $title );
+		if ( '' !== $section && strcasecmp( $t, $section ) ) {
+			$t = trim( preg_replace( '/\s*' . preg_quote( $section, '/' ) . '\s*$/i', '', $t ) );
+		}
+		if ( '' !== $parent ) {
+			$brand = trim( preg_replace( '/\s*' . preg_quote( $section, '/' ) . '\s*$/i', '', $parent ) );
+			$brand = trim( preg_replace( '/^Other Brands$/i', '', $brand ) );
+			if ( '' !== $brand && 0 === stripos( $t . ' ', $brand . ' ' ) && strlen( $t ) > strlen( $brand ) ) {
+				$rest = trim( substr( $t, strlen( $brand ) ) );
+				if ( preg_match( '/^[\d"(]/', $rest ) ) {
+					// "13" on its own says nothing: keep the range, drop only the maker ("iPhone 13").
+					$maker = strtok( $brand, ' ' );
+					$rest  = 0 === stripos( $t, $maker . ' ' ) ? trim( substr( $t, strlen( $maker ) ) ) : $t;
+				}
+				$t = $rest;
+			}
+		}
+		$t = trim( preg_replace( '/\s+Compatible$/i', '', $t ) );
+		return '' === $t ? $title : $t;
+	}
 }

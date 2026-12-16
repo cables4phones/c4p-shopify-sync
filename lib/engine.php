@@ -12,7 +12,7 @@
  */
 
 final class C4P_Engine {
-	const ORG_VERSION = '2026-12-16-short-names';
+	const ORG_VERSION = '2026-12-16-section-pictures';
 
 
 	private $cfg;
@@ -1233,7 +1233,7 @@ final class C4P_Engine {
 					}
 				}
 				// No picture of its own: use one of its products' photos (the theme shows a placeholder otherwise).
-				if ( empty( $c['image']['url'] ) && ! empty( $c['products']['nodes'] ) ) {
+				if ( empty( $c['image']['url'] ) && ! empty( $c['products']['nodes'] ) && empty( $this->state['section_img'][ $this->state['collections'][ $k ]['handle'] ] ) ) {
 					foreach ( $c['products']['nodes'] as $pn ) {
 						if ( ! empty( $pn['featuredMedia']['preview']['image']['url'] ) ) {
 							$input['image'] = array( 'src' => $pn['featuredMedia']['preview']['image']['url'], 'altText' => $title );
@@ -1282,6 +1282,35 @@ final class C4P_Engine {
 				}
 			}
 			$o['stage'] = 'rename'; // menu first (quick), then names, links and pictures
+		}
+	}
+
+	/** The 7 main sections get the designed pictures kept in this repository (assets/sections/<handle>.jpg). */
+	private function section_pictures( array $tree ) {
+		$dir = dirname( __DIR__ ) . '/assets/sections/';
+		foreach ( $tree as $r ) {
+			$c = isset( $this->state['collections'][ $r['key'] ] ) ? $this->state['collections'][ $r['key'] ] : null;
+			if ( ! $c || ! is_file( $dir . $c['handle'] . '.jpg' ) ) {
+				continue;
+			}
+			$ver = md5_file( $dir . $c['handle'] . '.jpg' );
+			if ( isset( $this->state['section_img'][ $c['handle'] ] ) && $this->state['section_img'][ $c['handle'] ] === $ver ) {
+				continue;
+			}
+			try {
+				$u = $this->sh->gql(
+					'mutation($input: CollectionInput!) { collectionUpdate(input: $input) { userErrors { field message } } }',
+					array( 'input' => array( 'id' => $c['id'], 'image' => array(
+						'src'     => 'https://raw.githubusercontent.com/cables4phones/c4p-shopify-sync/main/assets/sections/' . $c['handle'] . '.jpg?v=' . substr( $ver, 0, 8 ),
+						'altText' => 'Cables 4 Phones ' . $this->org_plan()['disp'][ $r['key'] ],
+					) ) )
+				);
+				C4P_Shopify::check( $u['collectionUpdate'], 'Section picture ' . $c['handle'] );
+				$this->state['section_img'][ $c['handle'] ] = $ver;
+				$this->log( 'Section picture set: ' . $c['handle'] );
+			} catch ( Throwable $e ) {
+				$this->log( 'Section picture not set for ' . $c['handle'] . ': ' . substr( $e->getMessage(), 0, 160 ) );
+			}
 		}
 	}
 
@@ -1362,6 +1391,7 @@ final class C4P_Engine {
 				$n = 0;
 				array_walk_recursive( $ours, function ( $v, $key ) use ( &$n ) { if ( 'resourceId' === $key ) { $n++; } } );
 				$this->log( 'Main menu updated: ' . count( $ours ) . ' sections, ' . $n . ' links.' );
+				$this->section_pictures( $tree );
 				return;
 			}
 			$this->log( 'Menu with ' . $cap . ' ranges per brand refused (' . substr( json_encode( $u['menuUpdate']['userErrors'] ), 0, 200 ) . ') - trying a smaller one.' );

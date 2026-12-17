@@ -9478,3 +9478,13 @@
 2026-12-16 14:40:30 UTC Page 9 of 20 (pre-owned devices).
 2026-12-16 14:43:43 UTC Page 19 of 20 (pre-owned devices).
 2026-12-16 23:19:58 UTC Finished: 0 created, 32688 updated, 13312 unchanged/skipped, 0 errors, 27 no longer listed (stock 0), 326 tidied, 0 published.
+2026-12-17 01:20:20 UTC Started tidying the shop: clean collection names, model links and the menu.
+2026-12-17 01:20:47 UTC Main menu updated: 7 sections, 1154 links.
+2026-12-17 01:20:48 UTC Section picture set: spare-parts
+2026-12-17 01:20:49 UTC Section picture set: lcd-assembly-screens-digitisers
+2026-12-17 01:20:50 UTC Section picture set: board-components
+2026-12-17 01:20:51 UTC Section picture set: accessories
+2026-12-17 01:20:52 UTC Section picture set: pre-owned-devices
+2026-12-17 01:20:53 UTC Section picture set: game-console
+2026-12-17 01:20:54 UTC Section picture set: tools-supplies
+2026-12-17 01:31:52 UTC Collections tidied: 95 renamed, 1933 given model/range links, 0 given a picture.

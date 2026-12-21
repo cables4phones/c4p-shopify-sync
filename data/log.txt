@@ -9899,3 +9899,5 @@
 2026-12-20 14:27:12 UTC Created collection: Samsung Galaxy J7 Aura
 2026-12-20 14:30:10 UTC Page 19 of 27 (pre-owned devices).
 2026-12-21 00:19:47 UTC Finished: 356 created, 31038 updated, 14924 unchanged/skipped, 0 errors, 14 no longer listed (stock 0), 1681 tidied, 14 published.
+2026-12-21 01:46:39 UTC Main menu updated: 7 sections, 1156 links.
+2026-12-21 02:00:27 UTC Collections tidied: 108 renamed, 1947 given model/range links, 37 given a picture.

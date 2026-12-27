@@ -10477,3 +10477,139 @@
 2026-12-26 14:01:21 UTC Page 9 of 28 (pre-owned devices).
 2026-12-26 14:04:42 UTC Page 19 of 28 (pre-owned devices).
 2026-12-26 22:10:13 UTC Finished: 0 created, 27085 updated, 19337 unchanged/skipped, 0 errors, 0 no longer listed (stock 0), 9 tidied, 0 published.
+2026-12-27 05:03:20 UTC Started full run (new products, photos, stock and prices).
+2026-12-27 05:11:40 UTC Category tree loaded (5069 MobileSentrix categories).
+2026-12-27 05:12:15 UTC Page 9 of 901.
+2026-12-27 05:12:52 UTC Page 19 of 901.
+2026-12-27 05:13:30 UTC Page 29 of 901.
+2026-12-27 05:14:08 UTC Page 39 of 901.
+2026-12-27 05:14:46 UTC Page 49 of 901.
+2026-12-27 05:15:25 UTC Page 59 of 901.
+2026-12-27 05:16:03 UTC Page 69 of 901.
+2026-12-27 05:16:41 UTC Page 79 of 901.
+2026-12-27 05:17:19 UTC Page 89 of 901.
+2026-12-27 05:17:58 UTC Page 99 of 901.
+2026-12-27 05:18:40 UTC Page 109 of 901.
+2026-12-27 05:19:20 UTC Page 119 of 901.
+2026-12-27 05:20:00 UTC Page 129 of 901.
+2026-12-27 05:20:40 UTC Page 139 of 901.
+2026-12-27 05:21:20 UTC Page 149 of 901.
+2026-12-27 05:22:02 UTC Page 159 of 901.
+2026-12-27 05:22:42 UTC Page 169 of 901.
+2026-12-27 05:23:22 UTC Page 179 of 901.
+2026-12-27 05:24:04 UTC Created collection: Samsung Galaxy J7 Halo Spare Parts
+2026-12-27 05:24:05 UTC Created collection: Samsung Galaxy J7 Halo LCD Assembly Screens & Digitisers
+2026-12-27 05:24:06 UTC Created collection: Samsung J7 Sky Pro Spare Parts
+2026-12-27 05:24:07 UTC Created collection: Samsung J7 Sky Pro LCD Assembly Screens & Digitisers
+2026-12-27 05:24:11 UTC Page 189 of 901.
+2026-12-27 05:24:51 UTC Page 199 of 901.
+2026-12-27 05:25:33 UTC Page 209 of 901.
+2026-12-27 05:26:18 UTC Page 219 of 901.
+2026-12-27 05:27:00 UTC Page 229 of 901.
+2026-12-27 05:27:40 UTC Page 239 of 901.
+2026-12-27 05:28:23 UTC Page 249 of 901.
+2026-12-27 05:29:03 UTC Page 259 of 901.
+2026-12-27 05:29:44 UTC Page 269 of 901.
+2026-12-27 05:30:26 UTC Page 279 of 901.
+2026-12-27 05:31:15 UTC Page 289 of 901.
+2026-12-27 05:31:59 UTC Page 299 of 901.
+2026-12-27 05:32:40 UTC Page 309 of 901.
+2026-12-27 05:33:21 UTC Page 319 of 901.
+2026-12-27 05:34:05 UTC Page 329 of 901.
+2026-12-27 05:34:45 UTC Page 339 of 901.
+2026-12-27 05:35:29 UTC Page 349 of 901.
+2026-12-27 05:36:13 UTC Page 359 of 901.
+2026-12-27 05:36:56 UTC Page 369 of 901.
+2026-12-27 05:37:39 UTC Page 379 of 901.
+2026-12-27 05:38:21 UTC Page 389 of 901.
+2026-12-27 05:39:18 UTC Page 399 of 901.
+2026-12-27 05:40:01 UTC Page 409 of 901.
+2026-12-27 05:40:50 UTC Page 419 of 901.
+2026-12-27 05:41:35 UTC Page 429 of 901.
+2026-12-27 05:42:19 UTC Page 439 of 901.
+2026-12-27 05:43:05 UTC Page 449 of 901.
+2026-12-27 05:43:53 UTC Page 459 of 901.
+2026-12-27 05:44:37 UTC Page 469 of 901.
+2026-12-27 05:45:22 UTC Page 479 of 901.
+2026-12-27 05:46:05 UTC Page 489 of 901.
+2026-12-27 05:46:49 UTC Page 499 of 901.
+2026-12-27 05:47:33 UTC Page 509 of 901.
+2026-12-27 05:48:17 UTC Page 519 of 901.
+2026-12-27 05:49:00 UTC Page 529 of 901.
+2026-12-27 05:49:44 UTC Page 539 of 901.
+2026-12-27 05:50:30 UTC Page 549 of 901.
+2026-12-27 05:51:14 UTC Page 559 of 901.
+2026-12-27 05:51:58 UTC Page 569 of 901.
+2026-12-27 05:52:45 UTC Page 579 of 901.
+2026-12-27 05:53:31 UTC Page 589 of 901.
+2026-12-27 05:53:55 UTC Created collection: Shop By Model Nintendo
+2026-12-27 05:53:56 UTC Created collection: Nintendo Switch 2
+2026-12-27 05:54:22 UTC Page 599 of 901.
+2026-12-27 05:55:14 UTC Page 609 of 901.
+2026-12-27 05:56:02 UTC Page 619 of 901.
+2026-12-27 05:56:51 UTC Page 629 of 901.
+2026-12-27 05:57:38 UTC Page 639 of 901.
+2026-12-27 05:58:44 UTC Page 649 of 901.
+2026-12-27 05:59:39 UTC Page 659 of 901.
+2026-12-27 06:00:33 UTC Page 669 of 901.
+2026-12-27 06:01:32 UTC Page 679 of 901.
+2026-12-27 06:02:20 UTC Page 689 of 901.
+2026-12-27 06:02:53 UTC Created collection: Mix Series
+2026-12-27 06:02:55 UTC Created collection: Mix Fold
+2026-12-27 06:03:11 UTC Page 699 of 901.
+2026-12-27 06:03:59 UTC Page 709 of 901.
+2026-12-27 06:04:45 UTC Page 719 of 901.
+2026-12-27 06:05:31 UTC Page 729 of 901.
+2026-12-27 06:06:17 UTC Page 739 of 901.
+2026-12-27 06:07:03 UTC Page 749 of 901.
+2026-12-27 06:07:49 UTC Page 759 of 901.
+2026-12-27 06:08:37 UTC Page 769 of 901.
+2026-12-27 06:09:25 UTC Page 779 of 901.
+2026-12-27 06:10:13 UTC Page 789 of 901.
+2026-12-27 06:10:44 UTC Created collection: Tab 10 (TB-X103)
+2026-12-27 06:11:07 UTC Page 799 of 901.
+2026-12-27 06:11:53 UTC Created collection: Y5 (2018)
+2026-12-27 06:11:55 UTC Created collection: F5 (2017)
+2026-12-27 06:12:04 UTC Page 809 of 901.
+2026-12-27 06:12:55 UTC Page 819 of 901.
+2026-12-27 06:13:43 UTC Page 829 of 901.
+2026-12-27 06:14:32 UTC Page 839 of 901.
+2026-12-27 06:15:26 UTC Page 849 of 901.
+2026-12-27 06:16:21 UTC Page 859 of 901.
+2026-12-27 06:17:18 UTC Page 869 of 901.
+2026-12-27 06:17:37 UTC Created collection: Motorola Moto Razr 40 Ultra Spare Parts
+2026-12-27 06:17:41 UTC Created collection: Motorola Moto Razr 40 Spare Parts
+2026-12-27 06:17:52 UTC Created collection: ROG Phone 6 Pro
+2026-12-27 06:17:55 UTC Created collection: ROG Phone 7 Pro
+2026-12-27 06:18:02 UTC Created collection: Doogee S Series
+2026-12-27 06:18:03 UTC Created collection: Doogee S95 Pro
+2026-12-27 06:18:04 UTC Created collection: Doogee S95 Pro Spare Parts
+2026-12-27 06:18:06 UTC Created collection: Doogee S95 Spare Parts
+2026-12-27 06:18:11 UTC Created collection: Doogee S80
+2026-12-27 06:18:12 UTC Created collection: Doogee S80 Spare Parts
+2026-12-27 06:18:16 UTC Created collection: Doogee S60
+2026-12-27 06:18:17 UTC Created collection: Doogee S60 Spare Parts
+2026-12-27 06:18:22 UTC Created collection: Doogee S68 Pro
+2026-12-27 06:18:23 UTC Created collection: Doogee S68 Pro Spare Parts
+2026-12-27 06:19:05 UTC Page 879 of 901.
+2026-12-27 06:19:21 UTC Created collection: Tab 8 NxtPaper 5G
+2026-12-27 06:19:22 UTC Created collection: TCL Tab 8 NxtPaper 5G Spare Parts
+2026-12-27 06:19:23 UTC Created collection: TCL Tab 8 NxtPaper 5G LCD Assembly Screens & Digitisers
+2026-12-27 06:20:04 UTC Page 889 of 901.
+2026-12-27 06:20:25 UTC Created collection: Instinct Tactical (45MM) (2019)
+2026-12-27 06:20:47 UTC Created collection: Apple iPhone 17E duplicated SKU 107182229868 Spare Parts
+2026-12-27 06:20:51 UTC Created collection: Apple iPhone 17E duplicated SKU 107182229867 Spare Parts
+2026-12-27 06:21:04 UTC Created collection: Apple iPhone 17E duplicated SKU 107182229866 Spare Parts
+2026-12-27 06:21:08 UTC Created collection: Apple iPhone 17E duplicated SKU 107182229865 Spare Parts
+2026-12-27 06:21:12 UTC Created collection: Honor Pad Series
+2026-12-27 06:21:13 UTC Created collection: Honor Pad 10 12.1"
+2026-12-27 06:21:14 UTC Created collection: Honor Pad 10 12.1" Spare Parts
+2026-12-27 06:22:39 UTC Page 899 of 901.
+2026-12-27 06:22:47 UTC Parts and accessories done (45010 records). Now pre-owned devices.
+2026-12-27 06:23:31 UTC Page 9 of 28 (pre-owned devices).
+2026-12-27 06:23:38 UTC Created collection: Apple iPad Mini 7
+2026-12-27 06:23:54 UTC Created collection: Watch Series SE2
+2026-12-27 06:24:20 UTC Page 19 of 28 (pre-owned devices).
+2026-12-27 06:26:07 UTC Created collection: Apple iPad Air M4
+2026-12-27 06:26:10 UTC Created collection: iWatch Series 8
+2026-12-27 06:36:41 UTC Finished: 126 created, 558 updated, 45722 unchanged/skipped, 0 errors, 5 no longer listed (stock 0), 129 tidied, 10 published.

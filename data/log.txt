@@ -10613,3 +10613,5 @@
 2026-12-27 06:26:07 UTC Created collection: Apple iPad Air M4
 2026-12-27 06:26:10 UTC Created collection: iWatch Series 8
 2026-12-27 06:36:41 UTC Finished: 126 created, 558 updated, 45722 unchanged/skipped, 0 errors, 5 no longer listed (stock 0), 129 tidied, 10 published.
+2026-12-27 08:58:05 UTC Main menu updated: 7 sections, 1157 links.
+2026-12-27 09:13:56 UTC Collections tidied: 121 renamed, 1948 given model/range links, 58 given a picture.

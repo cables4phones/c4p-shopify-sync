@@ -869,8 +869,8 @@ final class C4P_Rules {
 					return ! empty( $kids[ $k ] ) || $count[ $k ] >= 10;
 				} ) );
 			}
-			// Never the "... Compatible ..." duplicates of a range.
-			$list = array_values( array_filter( $list, function ( $k ) use ( $disp ) { return false === stripos( $disp[ $k ], ' Compatible ' ); } ) );
+			// Never the "... Compatible ..." duplicates of a range, nor part names ("Slider Key For OnePlus 9").
+			$list = array_values( array_filter( $list, function ( $k ) use ( $disp ) { return false === stripos( $disp[ $k ], ' Compatible ' ) && ! preg_match( '/\sFor\s/i', $disp[ $k ] ); } ) );
 			if ( 3 === $level ) {
 				// Ranges first: the MobileSentrix sub-categories of the brand (iPhone, iPad, MacBook...),
 				// not the single models that also sit under it.
@@ -916,6 +916,12 @@ final class C4P_Rules {
 					// "13" on its own says nothing: keep the range, drop only the maker ("iPhone 13").
 					$maker = strtok( $brand, ' ' );
 					$rest  = 0 === stripos( $t, $maker . ' ' ) ? trim( substr( $t, strlen( $maker ) ) ) : $t;
+					if ( preg_match( '/^[\d"(]/', $rest ) ) {
+						// The maker is the whole brand ("OnePlus 2"): keep it.
+						$rest = $t;
+					}
+				} elseif ( preg_match( '/^One$/i', $rest ) ) {
+					$rest = $t;
 				}
 				$t = $rest;
 			}

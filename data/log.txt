@@ -10710,3 +10710,6 @@
 2026-12-28 06:31:59 UTC Page 9 of 28 (pre-owned devices).
 2026-12-28 06:32:33 UTC Page 19 of 28 (pre-owned devices).
 2026-12-28 06:41:33 UTC Finished: 0 created, 414 updated, 45986 unchanged/skipped, 0 errors, 3 no longer listed (stock 0), 5 tidied, 0 published.
+2026-12-29 02:05:02 UTC Started tidying the shop: clean collection names, model links and the menu.
+2026-12-29 02:05:33 UTC Main menu updated: 7 sections, 1155 links.
+2026-12-29 02:08:22 UTC Collections tidied: 96 renamed, 21 given model/range links, 0 given a picture.
